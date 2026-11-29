@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "red": [
   "川湖(2059):投信連 3 日買超(認養訊號,20日淨買 +944 張)",
   "華邦電(2344):投信連 3 日買超(認養訊號,20日淨買 -10,801 張)",
@@ -19,9 +19,15 @@
   "昇陽半導體(8028):投信連 3 日買超(認養訊號,20日淨買 -841 張)",
   "群聯(8299):投信連 3 日買超(認養訊號,20日淨買 +7,079 張)",
   "金居(8358):投信連 3 日賣超(棄養警訊,20日淨賣 -2,844 張)",
+  "🇺🇸 TSLA ⬇️ Overweight→Underweight(Morgan Stanley)",
+  "🇺🇸 TSLA ⬇️ Buy→Overweight(Jefferies)",
+  "🇺🇸 TSLA ⬇️ Neutral→Underperform(Citigroup)",
+  "🇺🇸 TSLA ⬇️ Overweight→Underweight(Piper Sandler)",
+  "🇺🇸 TSLA ⬆️ Neutral→Buy(UBS)",
   "世界健身-KY(2762):融資5日驟減-33.5%(疑似斷頭/停損潮,股價同期止穩,籌碼出清轉機留意)",
   "旭然(4556):融資5日驟減-31.8%(疑似斷頭/停損潮,股價同期止穩,籌碼出清轉機留意)",
   "大豐電(6184):融資5日驟減-15.4%(疑似斷頭/停損潮,股價同期止穩,籌碼出清轉機留意)",
+  "濱川(1569):千張大戶持股比週增2.02個百分點(大戶顯著加碼)",
   "川湖(2059):千張大戶持股比週增1.37個百分點(大戶顯著加碼)",
   "台嘉碩(3221):千張大戶持股比週增1.00個百分點(大戶顯著加碼)",
   "聯鈞(3450):千張大戶持股比週增1.85個百分點(大戶顯著加碼)",
@@ -29,7 +35,7 @@
   "正淩(8147):千張大戶持股比週增1.16個百分點(大戶顯著加碼)",
   "群聯(8299):千張大戶持股比週增1.67個百分點(大戶顯著加碼)",
   "創見(2451):毛利率QoQ驟降-6.7個百分點(較 115Q2 至 115Q3)",
-  "正文(4906):法說會4天內召開(波動事件窗口逼近)"
+  "正文(4906):法說會3天內召開(波動事件窗口逼近)"
  ],
  "yellow": [
   "濱川(1569):法人 20 日淨買超 +4,988 張(未成連續型態)",
@@ -65,12 +71,6 @@
   "熙特爾-創(7740):法人 20 日淨買超 +744 張(未成連續型態)",
   "正淩(8147):法人 20 日淨買超 +872 張(未成連續型態)",
   "山林水(8473):法人 20 日淨賣超 -911 張(未成連續型態)",
-  "全新(2455) 重訊[2026-11-27]:公告本公司取得土地及地上建物之相關資訊",
-  "聯德控股-KY(4912) 重訊[2026-11-27]:代子公司聯德精密材料(中國)股份有限公司公告董事會決議 召開2026年第一次臨時股東會",
-  "聯德控股-KY(4912) 重訊[2026-11-27]:代子公司聯德精密材料(中國)股份有限公司公告 董事會通過有價證券投資額度案",
-  "合晶(6182) 重訊[2026-11-27]:代子公司上海晶沛電子材料有限公司公告 董事會決議向關係人取得不動產使用權資產",
-  "合晶(6182) 重訊[2026-11-27]:代子公司上海晶沛電子材料有限公司公告 董事會決議向關係人取得不動產使用權資產",
-  "台嘉碩(3221) 重訊[2026-11-27]:代子公司嘉碩生醫電子股份有限公司公告民事訴訟相關事宜",
   "🏛️ AAPL 國會議員買進:Ed Case(House) 2026-11-21 揭露",
   "🏛️ MSFT 國會議員買進:Michael Rulli(House) 2026-11-18 揭露",
   "泰藝(8289) 今日漲幅排行第2(+10.0%),異常活躍",
@@ -86,8 +86,6 @@
   "松川精密(7788):融資5日暴增41.5%(散戶追高過熱)",
   "崇越(5434):機構借券賣出5日遽減-22.5%(回補潮,空頭力道減弱)",
   "帆宣(6196):機構借券賣出5日遽減-34.9%(回補潮,空頭力道減弱)",
-  "濱川(1569):千張大戶持股比週減-2.88個百分點(大戶出脫,籌碼鬆動)",
-  "威健(3033):千張大戶持股比週減-1.36個百分點(大戶出脫,籌碼鬆動)",
   "精材(3374):千張大戶持股比週減-1.42個百分點(大戶出脫,籌碼鬆動)",
   "由田(3455):千張大戶持股比週減-1.74個百分點(大戶出脫,籌碼鬆動)",
   "界霖(5285):千張大戶持股比週減-2.71個百分點(大戶出脫,籌碼鬆動)",
@@ -104,14 +102,14 @@
   "帆宣(6196):負債比率74.0%(較 115Q2 至 115Q3)",
   "緯穎(6669):負債比率72.7%(較 115Q2 至 115Q3)",
   "聯友金屬-創(7610):毛利率QoQ下滑-3.0個百分點(較 115Q2 至 115Q3)",
-  "信邦(3023):法說會11天後召開",
-  "嘉澤(3533):法說會11天後召開|簡報摘要:LOTES為全球前三大中央處理器插座供應商、車用市場將在未來數年內有更顯著的貢獻、核心競爭力包括自行設計及製造模具和自動化設備|圖表:Unit: Million (NT$)·Revenue Q2'26 9,569 → Q3'26 9,958、Unit: Million (NT$)·EPS(NT$) Q2'26 17.68 → Q3'26 17.06"
+  "信邦(3023):法說會10天後召開",
+  "嘉澤(3533):法說會10天後召開|簡報摘要:LOTES為全球前三大中央處理器插座供應商、車用市場將在未來數年內有更顯著的貢獻、核心競爭力包括沖壓模具、塑膠模具及自動化機械|圖表:Unit: Million (NT$)·Revenue Q2'26 9,569 → Q3'26 9,958、Unit: Million (NT$)·EPS(NT$) Q2'26 17.68 → Q3'26 17.06"
  ],
  "calibration": {
-  "updated": "2026-11-28",
-  "n_rows": 1706,
-  "n_interim": 440,
-  "n_final": 86,
+  "updated": "2026-11-29",
+  "n_rows": 1712,
+  "n_interim": 429,
+  "n_final": 85,
   "model": "empirical_band_v4",
   "lam": 0.8,
   "drift": 0.07,
@@ -211,14 +209,14 @@
    },
    "caveat": "universe=現存發行公司(倖存者偏差);判定閘門一律用 band_lo(最差年份);live 帳本 predictions.jsonl 持續對答案;G1_brier.oos_brier_cal 是「假設全列都拿到校準」的理想值,實際部署有 oos_frac_out_of_domain 比例落回未校準 raw(見 cb_ledger.py),誠實部署量測見 oos_brier_cal_deployment_realistic"
   },
-  "brier_interim": 0.1318,
+  "brier_interim": 0.1311,
   "coin_flip_brier": 0.25,
-  "avg_pred_interim": 0.371,
-  "realized_interim": 0.1955,
+  "avg_pred_interim": 0.372,
+  "realized_interim": 0.1981,
   "shrink": 0.6,
   "note": "樣本 2 筆 <20,校準閘門未開(小樣本校準=雜訊)",
   "final_hit_rate": 1.0,
-  "final_avg_pred": 0.6478
+  "final_avg_pred": 0.6502
  },
  "watchlist_n": 71,
  "by_code": {
@@ -230,8 +228,8 @@
    },
    {
     "source": "holders",
-    "level": "yellow",
-    "signal": "濱川(1569):千張大戶持股比週減-2.88個百分點(大戶出脫,籌碼鬆動)"
+    "level": "red",
+    "signal": "濱川(1569):千張大戶持股比週增2.02個百分點(大戶顯著加碼)"
    }
   ],
   "1785": [
@@ -325,11 +323,6 @@
     "source": "institutional",
     "level": "yellow",
     "signal": "全新(2455):法人 20 日淨買超 +215 張(未成連續型態)"
-   },
-   {
-    "source": "mops_news",
-    "level": "yellow",
-    "signal": "全新(2455) 重訊[2026-11-27]:公告本公司取得土地及地上建物之相關資訊"
    }
   ],
   "3023": [
@@ -346,7 +339,7 @@
    {
     "source": "investor_conf",
     "level": "yellow",
-    "signal": "信邦(3023):法說會11天後召開"
+    "signal": "信邦(3023):法說會10天後召開"
    }
   ],
   "3033": [
@@ -354,11 +347,6 @@
     "source": "institutional",
     "level": "yellow",
     "signal": "威健(3033):法人 20 日淨賣超 -15,308 張(未成連續型態)"
-   },
-   {
-    "source": "holders",
-    "level": "yellow",
-    "signal": "威健(3033):千張大戶持股比週減-1.36個百分點(大戶出脫,籌碼鬆動)"
    },
    {
     "source": "tw_financials",
@@ -402,11 +390,6 @@
     "source": "institutional",
     "level": "yellow",
     "signal": "台嘉碩(3221):法人 20 日淨買超 +397 張(未成連續型態)"
-   },
-   {
-    "source": "mops_news",
-    "level": "yellow",
-    "signal": "台嘉碩(3221) 重訊[2026-11-27]:代子公司嘉碩生醫電子股份有限公司公告民事訴訟相關事宜"
    },
    {
     "source": "tw_rank",
@@ -478,7 +461,7 @@
    {
     "source": "investor_conf",
     "level": "yellow",
-    "signal": "嘉澤(3533):法說會11天後召開|簡報摘要:LOTES為全球前三大中央處理器插座供應商、車用市場將在未來數年內有更顯著的貢獻、核心競爭力包括自行設計及製造模具和自動化設備|圖表:Unit: Million (NT$)·Revenue Q2'26 9,569 → Q3'26 9,958、Unit: Million (NT$)·EPS(NT$) Q2'26 17.68 → Q3'26 17.06"
+    "signal": "嘉澤(3533):法說會10天後召開|簡報摘要:LOTES為全球前三大中央處理器插座供應商、車用市場將在未來數年內有更顯著的貢獻、核心競爭力包括沖壓模具、塑膠模具及自動化機械|圖表:Unit: Million (NT$)·Revenue Q2'26 9,569 → Q3'26 9,958、Unit: Million (NT$)·EPS(NT$) Q2'26 17.68 → Q3'26 17.06"
    }
   ],
   "3706": [
@@ -518,7 +501,7 @@
    {
     "source": "investor_conf",
     "level": "red",
-    "signal": "正文(4906):法說會4天內召開(波動事件窗口逼近)"
+    "signal": "正文(4906):法說會3天內召開(波動事件窗口逼近)"
    }
   ],
   "4912": [
@@ -526,16 +509,6 @@
     "source": "institutional",
     "level": "red",
     "signal": "聯德控股-KY(4912):外資連 6 日賣超(5日淨賣 -274 張)"
-   },
-   {
-    "source": "mops_news",
-    "level": "plain",
-    "signal": "聯德控股-KY(4912) 重訊[2026-11-27]:代子公司聯德精密材料(中國)股份有限公司公告董事會決議 召開2026年第一次臨時股東會"
-   },
-   {
-    "source": "mops_news",
-    "level": "plain",
-    "signal": "聯德控股-KY(4912) 重訊[2026-11-27]:代子公司聯德精密材料(中國)股份有限公司公告 董事會通過有價證券投資額度案"
    }
   ],
   "5263": [
@@ -581,16 +554,6 @@
     "source": "institutional",
     "level": "yellow",
     "signal": "合晶(6182):法人 20 日淨買超 +18,481 張(未成連續型態)"
-   },
-   {
-    "source": "mops_news",
-    "level": "yellow",
-    "signal": "合晶(6182) 重訊[2026-11-27]:代子公司上海晶沛電子材料有限公司公告 董事會決議向關係人取得不動產使用權資產"
-   },
-   {
-    "source": "mops_news",
-    "level": "yellow",
-    "signal": "合晶(6182) 重訊[2026-11-27]:代子公司上海晶沛電子材料有限公司公告 董事會決議向關係人取得不動產使用權資產"
    }
   ],
   "6191": [
@@ -794,6 +757,33 @@
     "signal": "山林水(8473):法人 20 日淨賣超 -911 張(未成連續型態)"
    }
   ],
+  "TSLA": [
+   {
+    "source": "us_analyst",
+    "level": "red",
+    "signal": "🇺🇸 TSLA ⬇️ Overweight→Underweight(Morgan Stanley)"
+   },
+   {
+    "source": "us_analyst",
+    "level": "red",
+    "signal": "🇺🇸 TSLA ⬇️ Buy→Overweight(Jefferies)"
+   },
+   {
+    "source": "us_analyst",
+    "level": "red",
+    "signal": "🇺🇸 TSLA ⬇️ Neutral→Underperform(Citigroup)"
+   },
+   {
+    "source": "us_analyst",
+    "level": "red",
+    "signal": "🇺🇸 TSLA ⬇️ Overweight→Underweight(Piper Sandler)"
+   },
+   {
+    "source": "us_analyst",
+    "level": "red",
+    "signal": "🇺🇸 TSLA ⬆️ Neutral→Buy(UBS)"
+   }
+  ],
   "AAPL": [
    {
     "source": "us_congress",
@@ -857,25 +847,18 @@
   ]
  },
  "new_red_since_last_run": [
-  "台嘉碩(3221):千張大戶持股比週增1.00個百分點(大戶顯著加碼)",
-  "川湖(2059):千張大戶持股比週增1.37個百分點(大戶顯著加碼)",
-  "昇陽半導體(8028):千張大戶持股比週增1.08個百分點(大戶顯著加碼)",
-  "正淩(8147):千張大戶持股比週增1.16個百分點(大戶顯著加碼)",
-  "聯鈞(3450):千張大戶持股比週增1.85個百分點(大戶顯著加碼)",
-  "華邦電(2344):投信連 3 日買超(認養訊號,20日淨買 -10,801 張)"
+  "濱川(1569):千張大戶持股比週增2.02個百分點(大戶顯著加碼)",
+  "🇺🇸 TSLA ⬆️ Neutral→Buy(UBS)",
+  "🇺🇸 TSLA ⬇️ Buy→Overweight(Jefferies)",
+  "🇺🇸 TSLA ⬇️ Neutral→Underperform(Citigroup)",
+  "🇺🇸 TSLA ⬇️ Overweight→Underweight(Morgan Stanley)",
+  "🇺🇸 TSLA ⬇️ Overweight→Underweight(Piper Sandler)"
  ],
- "new_red_count": 6,
+ "new_red_count": 2,
  "confluence_top": [
   {
    "code": "2059",
    "name": "川湖",
-   "kind": "divergence",
-   "conviction": 3,
-   "n_camps": 2
-  },
-  {
-   "code": "3221",
-   "name": "台嘉碩",
    "kind": "divergence",
    "conviction": 3,
    "n_camps": 2
@@ -911,6 +894,20 @@
   {
    "code": "8299",
    "name": "群聯",
+   "kind": "confluence_bull",
+   "conviction": 2,
+   "n_camps": 1
+  },
+  {
+   "code": "1569",
+   "name": "濱川",
+   "kind": "confluence_bull",
+   "conviction": 2,
+   "n_camps": 1
+  },
+  {
+   "code": "3221",
+   "name": "台嘉碩",
    "kind": "confluence_bull",
    "conviction": 2,
    "n_camps": 1
@@ -972,20 +969,6 @@
    "n_camps": 1
   },
   {
-   "code": "1569",
-   "name": "濱川",
-   "kind": "divergence",
-   "conviction": 2,
-   "n_camps": 1
-  },
-  {
-   "code": "3033",
-   "name": "威健",
-   "kind": "confluence_bear",
-   "conviction": 2,
-   "n_camps": 1
-  },
-  {
    "code": "3455",
    "name": "由田",
    "kind": "divergence",
@@ -1005,21 +988,22 @@
    "kind": "divergence",
    "conviction": 2,
    "n_camps": 1
+  },
+  {
+   "code": "6944",
+   "name": "兆聯實業",
+   "kind": "divergence",
+   "conviction": 2,
+   "n_camps": 1
   }
  ],
  "new_confluence_since_last_run": [
-  "⚡背離:川湖(2059)×3源·2陣營",
-  "⚡背離:台嘉碩(3221)×3源·2陣營",
-  "🟢匯流做多:昇陽半導體(8028)×2源·1陣營",
-  "🟢匯流做多:聯鈞(3450)×2源·1陣營",
-  "⚡背離:崇越(5434)×2源·1陣營",
-  "⚡背離:樺漢(6414)×2源·1陣營",
-  "🟢匯流做多:正淩(8147)×2源·1陣營",
-  "⚡背離:濱川(1569)×2源·1陣營",
-  "⚡背離:由田(3455)×2源·1陣營",
-  "⚡背離:界霖(5285)×2源·1陣營"
+  "🔴匯流做空:矽科宏晟(6725)×2源·2陣營",
+  "🟢匯流做多:群聯(8299)×2源·1陣營",
+  "🟢匯流做多:濱川(1569)×2源·1陣營",
+  "🟢匯流做多:台嘉碩(3221)×2源·1陣營"
  ],
- "new_confluence_count": 10,
+ "new_confluence_count": 4,
  "sec_rule_changes": [
   {
    "date": "2026-11-13",
@@ -1031,22 +1015,22 @@
  "news_broad_themes": [
   {
    "type": "political",
-   "headline": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
-   "url": "https://news.cnyes.com/news/id/6674396",
-   "date": "2026-11-28"
+   "headline": "川普關稅戰恐難退場！ING示警美國貿易保護主義難逆轉",
+   "url": "https://news.cnyes.com/news/id/6674590",
+   "date": "2026-11-29"
   },
   {
    "type": "macro",
-   "headline": "前高盛策略師警告：風險資產將全面崩跌 逼得Fed 12月放棄升息",
-   "url": "https://news.cnyes.com/news/id/6673731",
-   "date": "2026-11-28"
+   "headline": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵",
+   "url": "https://news.cnyes.com/news/id/6674738",
+   "date": "2026-11-29"
   }
  ],
  "gold_macro": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "xau_usd": 3653.63,
   "level": "plain",
-  "signal": "金價 $3,654,單日跌 0.1%"
+  "signal": "金價 $3,654,單日漲 0.0%"
  },
  "exa_events": {
   "themes": {},
@@ -1054,5 +1038,5 @@
   "budget_used": 0,
   "budget_cap": 800
  },
- "signal_ledger_new": 3
+ "signal_ledger_new": 0
 }
