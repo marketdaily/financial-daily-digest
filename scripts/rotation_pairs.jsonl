@@ -314,25 +314,25 @@
 {"date": "2026-11-13", "market": "us", "from": "QQQM", "to": "AMD", "from_px": 283.39, "to_px": 585.3, "from_ret": -10.27, "to_ret": -20.54, "rel": -10.27, "win": false, "settled": true}
 {"date": "2026-11-13", "market": "us", "from": "SOXX", "to": "AMD", "from_px": 154.99, "to_px": 585.3, "from_ret": -17.35, "to_ret": -20.54, "rel": -3.19, "win": false, "settled": true}
 {"date": "2026-11-13", "market": "us", "from": "MU", "to": "AMD", "from_px": 798.44, "to_px": 585.3, "from_ret": -23.62, "to_ret": -20.54, "rel": 3.08, "win": true, "settled": true}
-{"date": "2026-11-16", "market": "tw", "from": "2317", "to": "5475", "from_px": 241.0, "to_px": 211.0}
-{"date": "2026-11-16", "market": "us", "from": "QCOM", "to": "AVGO", "from_px": 172.47, "to_px": 347.01}
-{"date": "2026-11-16", "market": "us", "from": "SOXX", "to": "AVGO", "from_px": 149.3, "to_px": 347.01}
-{"date": "2026-11-16", "market": "us", "from": "QQQM", "to": "AVGO", "from_px": 279.97, "to_px": 347.01}
-{"date": "2026-11-17", "market": "tw", "from": "2313", "to": "2412", "from_px": 193.0, "to_px": 163.5}
-{"date": "2026-11-17", "market": "tw", "from": "2330", "to": "2412", "from_px": 2215.0, "to_px": 163.5}
-{"date": "2026-11-18", "market": "tw", "from": "2313", "to": "2891", "from_px": 184.5, "to_px": 77.5}
-{"date": "2026-11-18", "market": "us", "from": "AMD", "to": "AVGO", "from_px": 503.41, "to_px": 341.6}
-{"date": "2026-11-18", "market": "us", "from": "SPYM", "to": "AVGO", "from_px": 86.22, "to_px": 341.6}
-{"date": "2026-11-18", "market": "us", "from": "META", "to": "AVGO", "from_px": 618.87, "to_px": 341.6}
-{"date": "2026-11-18", "market": "us", "from": "TSLA", "to": "AVGO", "from_px": 380.11, "to_px": 341.6}
-{"date": "2026-11-19", "market": "tw", "from": "2330", "to": "2412", "from_px": 2175.0, "to_px": 164.5}
-{"date": "2026-11-19", "market": "us", "from": "QCOM", "to": "AMZN", "from_px": 159.81, "to_px": 267.74}
-{"date": "2026-11-19", "market": "us", "from": "QQQM", "to": "AMZN", "from_px": 271.58, "to_px": 267.74}
-{"date": "2026-11-19", "market": "us", "from": "SPYM", "to": "AMZN", "from_px": 85.97, "to_px": 267.74}
-{"date": "2026-11-19", "market": "us", "from": "GOOGL", "to": "AMZN", "from_px": 282.44, "to_px": 267.74}
-{"date": "2026-11-19", "market": "us", "from": "META", "to": "AMZN", "from_px": 616.38, "to_px": 267.74}
-{"date": "2026-11-20", "market": "tw", "from": "2313", "to": "3105", "from_px": 169.0, "to_px": 423.0}
-{"date": "2026-11-20", "market": "tw", "from": "2330", "to": "3105", "from_px": 2100.0, "to_px": 423.0}
+{"date": "2026-11-16", "market": "tw", "from": "2317", "to": "5475", "from_px": 241.0, "to_px": 211.0, "from_ret": -5.72, "to_ret": -23.31, "rel": -17.59, "win": false, "settled": true}
+{"date": "2026-11-16", "market": "us", "from": "QCOM", "to": "AVGO", "from_px": 172.47, "to_px": 347.01, "from_ret": -1.86, "to_ret": -5.95, "rel": -4.09, "win": false, "settled": true}
+{"date": "2026-11-16", "market": "us", "from": "SOXX", "to": "AVGO", "from_px": 149.3, "to_px": 347.01, "from_ret": -0.71, "to_ret": -5.95, "rel": -5.25, "win": false, "settled": true}
+{"date": "2026-11-16", "market": "us", "from": "QQQM", "to": "AVGO", "from_px": 279.97, "to_px": 347.01, "from_ret": -1.66, "to_ret": -5.95, "rel": -4.3, "win": false, "settled": true}
+{"date": "2026-11-17", "market": "tw", "from": "2313", "to": "2412", "from_px": 193.0, "to_px": 163.5, "from_ret": -8.13, "to_ret": 0.0, "rel": 8.13, "win": true, "settled": true}
+{"date": "2026-11-17", "market": "tw", "from": "2330", "to": "2412", "from_px": 2215.0, "to_px": 163.5, "from_ret": 2.76, "to_ret": 0.0, "rel": -2.76, "win": false, "settled": true}
+{"date": "2026-11-18", "market": "tw", "from": "2313", "to": "2891", "from_px": 184.5, "to_px": 77.5, "from_ret": -18.4, "to_ret": -10.22, "rel": 8.18, "win": true, "settled": true}
+{"date": "2026-11-18", "market": "us", "from": "AMD", "to": "AVGO", "from_px": 503.41, "to_px": 341.6, "from_ret": -23.41, "to_ret": -15.02, "rel": 8.39, "win": true, "settled": true}
+{"date": "2026-11-18", "market": "us", "from": "SPYM", "to": "AVGO", "from_px": 86.22, "to_px": 341.6, "from_ret": -1.86, "to_ret": -15.02, "rel": -13.16, "win": false, "settled": true}
+{"date": "2026-11-18", "market": "us", "from": "META", "to": "AVGO", "from_px": 618.87, "to_px": 341.6, "from_ret": -1.05, "to_ret": -15.02, "rel": -13.97, "win": false, "settled": true}
+{"date": "2026-11-18", "market": "us", "from": "TSLA", "to": "AVGO", "from_px": 380.11, "to_px": 341.6, "from_ret": -0.93, "to_ret": -15.02, "rel": -14.09, "win": false, "settled": true}
+{"date": "2026-11-19", "market": "tw", "from": "2330", "to": "2412", "from_px": 2175.0, "to_px": 164.5, "from_ret": 2.14, "to_ret": 0.3, "rel": -1.84, "win": false, "settled": true}
+{"date": "2026-11-19", "market": "us", "from": "QCOM", "to": "AMZN", "from_px": 159.81, "to_px": 267.74, "from_ret": 10.65, "to_ret": -1.26, "rel": -11.92, "win": false, "settled": true}
+{"date": "2026-11-19", "market": "us", "from": "QQQM", "to": "AMZN", "from_px": 271.58, "to_px": 267.74, "from_ret": 0.91, "to_ret": -1.26, "rel": -2.17, "win": false, "settled": true}
+{"date": "2026-11-19", "market": "us", "from": "SPYM", "to": "AMZN", "from_px": 85.97, "to_px": 267.74, "from_ret": 1.77, "to_ret": -1.26, "rel": -3.03, "win": false, "settled": true}
+{"date": "2026-11-19", "market": "us", "from": "GOOGL", "to": "AMZN", "from_px": 282.44, "to_px": 267.74, "from_ret": 0.84, "to_ret": -1.26, "rel": -2.11, "win": false, "settled": true}
+{"date": "2026-11-19", "market": "us", "from": "META", "to": "AMZN", "from_px": 616.38, "to_px": 267.74, "from_ret": 5.49, "to_ret": -1.26, "rel": -6.75, "win": false, "settled": true}
+{"date": "2026-11-20", "market": "tw", "from": "2313", "to": "3105", "from_px": 169.0, "to_px": 423.0, "from_ret": 20.98, "to_ret": 16.67, "rel": -4.32, "win": false, "settled": true}
+{"date": "2026-11-20", "market": "tw", "from": "2330", "to": "3105", "from_px": 2100.0, "to_px": 423.0, "from_ret": 9.0, "to_ret": 16.67, "rel": 7.67, "win": true, "settled": true}
 {"date": "2026-11-20", "market": "us", "from": "AMD", "to": "AMZN", "from_px": 489.19, "to_px": 257.37}
 {"date": "2026-11-20", "market": "us", "from": "QCOM", "to": "AMZN", "from_px": 162.01, "to_px": 257.37}
 {"date": "2026-11-20", "market": "us", "from": "QQQM", "to": "AMZN", "from_px": 265.64, "to_px": 257.37}
@@ -347,3 +347,12 @@
 {"date": "2026-11-27", "market": "us", "from": "META", "to": "IBM", "from_px": 609.89, "to_px": 243.47}
 {"date": "2026-11-27", "market": "us", "from": "GOOGL", "to": "IBM", "from_px": 273.1, "to_px": 243.47}
 {"date": "2026-11-27", "market": "us", "from": "TSLA", "to": "IBM", "from_px": 380.14, "to_px": 243.47}
+{"date": "2026-11-28", "market": "us", "from": "MRVL", "to": "COHR", "from_px": 140.54, "to_px": 223.79}
+{"date": "2026-11-28", "market": "tw", "from": "2313", "to": "7717", "from_px": 184.5, "to_px": 556.0}
+{"date": "2026-11-28", "market": "us", "from": "SOXX", "to": "COHR", "from_px": 134.07, "to_px": 223.79}
+{"date": "2026-11-28", "market": "us", "from": "QQQM", "to": "COHR", "from_px": 268.05, "to_px": 223.79}
+{"date": "2026-11-28", "market": "tw", "from": "2330", "to": "7717", "from_px": 2180.0, "to_px": 556.0}
+{"date": "2026-11-28", "market": "tw", "from": "2317", "to": "7717", "from_px": 219.0, "to_px": 556.0}
+{"date": "2026-11-28", "market": "us", "from": "MSFT", "to": "COHR", "from_px": 492.85, "to_px": 223.79}
+{"date": "2026-11-28", "market": "tw", "from": "2308", "to": "7717", "from_px": 1125.0, "to_px": 556.0}
+{"date": "2026-11-28", "market": "tw", "from": "8299", "to": "7717", "from_px": 1580.0, "to_px": 556.0}
