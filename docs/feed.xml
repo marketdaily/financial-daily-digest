@@ -6,7 +6,7 @@
   <atom:link href="https://marketdaily.ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>MarketDaily 個股深度分析 — 美股、台股長尾主題,每週更新。</description>
   <language>zh-tw</language>
-  <lastBuildDate>Mon, 23 Nov 2026 16:36:03 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 16:35:39 +0800</lastBuildDate>
   <ttl>720</ttl>
   <generator>MarketDaily blog_feed.py</generator>
   <image>
@@ -14,6 +14,46 @@
     <title>MarketDaily 個股分析</title>
     <link>https://marketdaily.ai/blog/</link>
   </image>
+  <item>
+    <title>台達電 (2308) 競爭優勢與護城河：電動車、AI 趨勢下的成長動能</title>
+    <link>https://marketdaily.ai/blog/2308-競爭優勢與護城河-202611?utm_source=rss&amp;utm_medium=feed&amp;utm_content=2308-競爭優勢與護城河-202611</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/2308-競爭優勢與護城河-202611</guid>
+    <pubDate>Mon, 30 Nov 2026 16:35:39 +0800</pubDate>
+    <description>在瞬息萬變的全球科技產業中，台達電 (2308) 作為台灣電子業的領頭羊之一，其競爭優勢與護城河一直是投資人高度關注的焦點。</description>
+    <category>2308</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/2308-競爭優勢與護城河-202611.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/2308-競爭優勢與護城河-202611.png" medium="image"/>
+  </item>
+  <item>
+    <title>台積電(2330) 法說會前哨:已揭露重點搶先看，聚焦營收與毛利率展望</title>
+    <link>https://marketdaily.ai/blog/2330-event-20261130?utm_source=rss&amp;utm_medium=feed&amp;utm_content=2330-event-20261130</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/2330-event-20261130</guid>
+    <pubDate>Mon, 30 Nov 2026 16:35:13 +0800</pubDate>
+    <description>台灣半導體龍頭台積電（2330）即將於 2026 年 11 月 30 日受邀參加瑞銀證券舉辦的「UBS Global Technology and AI Conference」。</description>
+    <category>2330</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/2330-event-20261130.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/2330-event-20261130.png" medium="image"/>
+  </item>
+  <item>
+    <title>股票新手第一次買股票：2026 年入門必備的 5 大準備</title>
+    <link>https://marketdaily.ai/blog/guide-第一次買股票前要準備什麼-202611?utm_source=rss&amp;utm_medium=feed&amp;utm_content=guide-第一次買股票前要準備什麼-202611</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/guide-第一次買股票前要準備什麼-202611</guid>
+    <pubDate>Mon, 30 Nov 2026 16:35:04 +0800</pubDate>
+    <description>對於許多股票新手來說，第一次買股票的念頭既興奮又帶點緊張。面對琳瑯滿目的資訊，你可能會想：「我到底該準備什麼才能開始投資？」別擔心！這篇文章將為你整理 2026 年進入股市前，所有你需要知道的實務準備，幫助你踏出穩健的第一步。</description>
+    <category>GUIDE</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/guide-第一次買股票前要準備什麼-202611.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/guide-第一次買股票前要準備什麼-202611.png" medium="image"/>
+  </item>
+  <item>
+    <title>現金流量表怎麼看？掌握三大現金流，洞悉企業真實體質（2026新手教學）</title>
+    <link>https://marketdaily.ai/blog/term-現金流量表-202611?utm_source=rss&amp;utm_medium=feed&amp;utm_content=term-現金流量表-202611</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/term-現金流量表-202611</guid>
+    <pubDate>Mon, 30 Nov 2026 16:34:51 +0800</pubDate>
+    <description>對於剛踏入投資領域的新手來說，財報分析往往令人望而卻步。然而，如果想真正了解一家公司的營運狀況，而不是只看股價漲跌，那麼學會現金流量表怎麼看絕對是必修課。</description>
+    <category>TERM</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/term-現金流量表-202611.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/term-現金流量表-202611.png" medium="image"/>
+  </item>
   <item>
     <title>Meta (META) 配息政策解析：投資人不可不知的 5 大關鍵</title>
     <link>https://marketdaily.ai/blog/meta-配息政策解析-202611?utm_source=rss&amp;utm_medium=feed&amp;utm_content=meta-配息政策解析-202611</link>
