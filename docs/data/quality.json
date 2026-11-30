@@ -4,7 +4,7 @@
   "subscribers": 50,
   "digest_clean_days_7d": "4/7",
   "fallback_7d": 14,
-  "social_posts_7d": 90
+  "social_posts_7d": 92
  },
  "digest": {
   "audit": {
@@ -63,20 +63,6 @@
    }
   ],
   "shifts": [
-   {
-    "date": "2026-11-26",
-    "market": "tw",
-    "start": "05:20:01",
-    "done": null,
-    "lateness_min": null,
-    "verdict": "incomplete",
-    "llm_tiers": {
-     "gemini": 9,
-     "groq_free": 11,
-     "other_free70b": 25,
-     "local_last_resort": 24
-    }
-   },
    {
     "date": "2026-11-26",
     "market": "us",
@@ -140,6 +126,20 @@
      "cf_free": 19,
      "other_free70b": 4
     }
+   },
+   {
+    "date": "2026-11-30",
+    "market": "us",
+    "start": "18:20:00",
+    "done": "20:19:18",
+    "lateness_min": 19.3,
+    "verdict": "late",
+    "llm_tiers": {
+     "gemini": 12,
+     "groq_free": 35,
+     "cf_free": 15,
+     "other_free70b": 19
+    }
    }
   ]
  },
@@ -164,5 +164,5 @@
   "guard_alert_tw": true,
   "guard_alert_us": false
  },
- "generated_utc": "2026-11-30T09:38:01Z"
+ "generated_utc": "2026-11-30T12:38:01Z"
 }
