@@ -1874,3 +1874,13 @@
 {"date": "2026-11-28", "code": "2059", "source": "holders", "level": "red", "signal": "川湖(2059):千張大戶持股比週增1.37個百分點(大戶顯著加碼)", "price_at_signal": null}
 {"date": "2026-11-28", "code": "3221", "source": "holders", "level": "red", "signal": "台嘉碩(3221):千張大戶持股比週增1.00個百分點(大戶顯著加碼)", "price_at_signal": null}
 {"date": "2026-11-28", "code": "5285", "source": "holders", "level": "yellow", "signal": "界霖(5285):千張大戶持股比週減-2.71個百分點(大戶出脫,籌碼鬆動)", "price_at_signal": null}
+{"date": "2026-11-30", "code": "3374", "source": "institutional", "level": "yellow", "signal": "精材(3374):法人 20 日淨賣超 -10,333 張(未成連續型態)", "price_at_signal": null}
+{"date": "2026-11-30", "code": "3533", "source": "tw_rank", "level": "yellow", "signal": "嘉澤(3533) 今日成交額排行第20(+1.0%),異常活躍", "price_at_signal": null}
+{"date": "2026-11-30", "code": "7751", "source": "margin", "level": "yellow", "signal": "竑騰(7751):融資5日暴增16.0%(散戶追高過熱)", "price_at_signal": null}
+{"date": "2026-11-30", "code": "8028", "source": "margin", "level": "yellow", "signal": "昇陽半導體(8028):融資5日暴增21.0%(散戶追高過熱)", "price_at_signal": null}
+{"date": "2026-11-30", "code": "3221", "source": "margin", "level": "yellow", "signal": "台嘉碩(3221):融資5日暴增21.6%(散戶追高過熱)", "price_at_signal": null}
+{"date": "2026-11-30", "code": "8182", "source": "leadflow", "level": "red", "signal": "加高(8182) 無消息近漲停+10.0%(連2根,5日+24.0%),疑資訊先行資金|外資+投信近3日僅+15張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-11-30", "code": "3163", "source": "leadflow", "level": "red", "signal": "波若威(3163) 無消息近漲停+10.0%(連2根,5日+21.4%),疑資訊先行資金|外資+投信近3日僅-340張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-11-30", "code": "3363", "source": "leadflow", "level": "red", "signal": "上詮(3363) 無消息近漲停+10.0%(連3根,5日+15.8%),疑資訊先行資金|外資+投信近3日僅-462張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-11-30", "code": "5468", "source": "leadflow", "level": "yellow", "signal": "凱鈺(5468) 無消息近漲停+9.9%(量能1.5×,5日+10.6%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-11-30", "code": "6922", "source": "investor_conf", "level": "yellow", "signal": "宸曜(6922):法說會8天後召開", "price_at_signal": null}
