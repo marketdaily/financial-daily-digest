@@ -1,23 +1,13 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "kpi": {
   "subscribers": 50,
   "digest_clean_days_7d": "4/7",
   "fallback_7d": 14,
-  "social_posts_7d": 93
+  "social_posts_7d": 77
  },
  "digest": {
-  "audit": {
-   "date": "2026-11-30",
-   "total_subscribers": 50,
-   "audit_failed": 3,
-   "fallback": 10,
-   "personalization_failed": 0,
-   "per_check": {
-    "ticker_no_zh_name": 2,
-    "verdict_monoculture": 1
-   }
-  },
+  "audit": null,
   "trend": [
    {
     "date": "2026-11-19",
@@ -149,8 +139,8 @@
   "disabled": false
  },
  "postcheck": {
-  "tw": 0,
-  "us": 0
+  "tw": null,
+  "us": null
  },
  "sitescan": {
   "date": "2026-11-30",
@@ -161,8 +151,8 @@
  "flags": {
   "hb_miss_tw": false,
   "hb_miss_us": false,
-  "guard_alert_tw": true,
-  "guard_alert_us": true
+  "guard_alert_tw": false,
+  "guard_alert_us": false
  },
- "generated_utc": "2026-11-30T14:38:01Z"
+ "generated_utc": "2026-11-30T16:08:01Z"
 }
