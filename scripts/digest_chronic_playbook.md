@@ -57,3 +57,9 @@
 - 修法:`manifest.kick_personal_if_missed()`——main.py 寫完 manifest 時,若公版 audio_*.json 已在且 personal_*.json 不在 ⇒ 背景 detached 補跑 personal.py(log=personal_kick_*.log);personal.py 加同班 O_EXCL 鎖(過期 1h 回收)防雙跑。
 - 未涵蓋:manifest 整班沒寫(10-23 us)=main.py 沒跑完/雲端代打,非本競態,仍由 postcheck 告警。
 - 測試:`scripts/test_personal_audio_late_manifest.py`(四種判定+鎖+main.py 接線突變會咬)。
+
+### 2026-12-01 / personal_audio(只診斷,沒改碼=交人工)
+- 根因:11-25/11-26/12-01 三個 tw 班 `logs/fallback_<date>.log` 全是 `Terminated … main.py` + `main.py exit=143`(SIGTERM,約 08:00 TW,生成還在 openrouter 慢路徑逐人跑)。manifest 只在「全員生成完、寄出前」才寫 ⇒ 被砍就整班沒有;信由雲端 failover 代寄(manifest 在雲端,不在 winrig)。
+- 判讀法:`grep -nE "exit=|🎙|Terminated" logs/fallback_<date>.log`(兩班共用一個檔,看行序分 tw/us);有 exit=143 沒有 🎙 ⇒ 就是這個病。
+- 不是 10-27 的競態,也不是 secret 未設;這是 `delivery`(route=escalate)上游病的下游症狀。真解=找出 08:00 送 SIGTERM 的程序+LLM 慢路徑(配額/桶),都不在白名單內;改 main.py 寫半套 manifest 對不上雲端實際寄出的信,所以不做。
+- 建議人工:①找出 08:00 SIGTERM main.py 的程序 ②postcheck 訊息直接帶出 exit=143,不要再寫「掛鉤沒跑或 secret 未設」誤導診斷。
