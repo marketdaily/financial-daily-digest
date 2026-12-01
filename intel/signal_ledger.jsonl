@@ -1884,3 +1884,11 @@
 {"date": "2026-11-30", "code": "3363", "source": "leadflow", "level": "red", "signal": "上詮(3363) 無消息近漲停+10.0%(連3根,5日+15.8%),疑資訊先行資金|外資+投信近3日僅-462張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-11-30", "code": "5468", "source": "leadflow", "level": "yellow", "signal": "凱鈺(5468) 無消息近漲停+9.9%(量能1.5×,5日+10.6%),疑資訊先行資金", "price_at_signal": null}
 {"date": "2026-11-30", "code": "6922", "source": "investor_conf", "level": "yellow", "signal": "宸曜(6922):法說會8天後召開", "price_at_signal": null}
+{"date": "2026-12-01", "code": "2367", "source": "mops_news", "level": "red", "signal": "燿華(2367) 重訊[2026-11-30]:公告本公司國內第三次無擔保轉換公司債代收價款行庫及 存儲專戶行庫", "price_at_signal": null}
+{"date": "2026-12-01", "code": "4542", "source": "mops_news", "level": "yellow", "signal": "科嶠(4542) 重訊[2026-11-30]:公告本公司取得土地與廠房", "price_at_signal": null}
+{"date": "2026-12-01", "code": "6414", "source": "margin", "level": "yellow", "signal": "樺漢(6414):融資5日暴增15.3%(散戶追高過熱)", "price_at_signal": null}
+{"date": "2026-12-01", "code": "7751", "source": "investor_conf", "level": "red", "signal": "竑騰(7751):法說會1天內召開(波動事件窗口逼近)|簡報摘要:鎖定全球前七大業者為目標客戶、預估先進封裝產業規模至2031年將以年複合14%成長、擴大產品線客戶群，從世界前7大客戶拓展到20大客戶", "price_at_signal": null}
+{"date": "2026-12-01", "code": "6846", "source": "mops_news", "level": "red", "signal": "綠茵(6846) 重訊[2026-11-30]:公告本公司辦理115年度現金增資發行新股暨國內第三次無擔保 轉換公司債，向金管會申請延長募集期間三個月", "price_at_signal": null}
+{"date": "2026-12-01", "code": "2464", "source": "leadflow", "level": "red", "signal": "盟立(2464) 無消息近漲停+9.8%(連2根,5日+16.8%),疑資訊先行資金|外資+投信近3日+1298張", "price_at_signal": null}
+{"date": "2026-12-01", "code": "3149", "source": "leadflow", "level": "red", "signal": "正達(3149) 無消息近漲停+9.9%(連2根,5日+12.4%),疑資訊先行資金|外資+投信近3日+1694張", "price_at_signal": null}
+{"date": "2026-12-01", "code": "6271", "source": "leadflow", "level": "red", "signal": "同欣電(6271) 無消息近漲停+9.8%(連3根,5日+20.8%),疑資訊先行資金|外資+投信近3日+1981張", "price_at_signal": null}
