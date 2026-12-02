@@ -1892,3 +1892,14 @@
 {"date": "2026-12-01", "code": "2464", "source": "leadflow", "level": "red", "signal": "盟立(2464) 無消息近漲停+9.8%(連2根,5日+16.8%),疑資訊先行資金|外資+投信近3日+1298張", "price_at_signal": null}
 {"date": "2026-12-01", "code": "3149", "source": "leadflow", "level": "red", "signal": "正達(3149) 無消息近漲停+9.9%(連2根,5日+12.4%),疑資訊先行資金|外資+投信近3日+1694張", "price_at_signal": null}
 {"date": "2026-12-01", "code": "6271", "source": "leadflow", "level": "red", "signal": "同欣電(6271) 無消息近漲停+9.8%(連3根,5日+20.8%),疑資訊先行資金|外資+投信近3日+1981張", "price_at_signal": null}
+{"date": "2026-12-02", "code": "3491", "source": "institutional", "level": "red", "signal": "昇達科(3491):投信連 3 日買超(認養訊號,20日淨買 +1,867 張)", "price_at_signal": null}
+{"date": "2026-12-02", "code": "3491", "source": "investor_conf", "level": "red", "signal": "昇達科(3491):法說會1天內召開(波動事件窗口逼近)", "price_at_signal": null}
+{"date": "2026-12-02", "code": "6290", "source": "institutional", "level": "red", "signal": "良維(6290):投信連 3 日買超(認養訊號,20日淨買 +133 張)", "price_at_signal": null}
+{"date": "2026-12-02", "code": "7788", "source": "mops_news", "level": "yellow", "signal": "松川精密(7788) 重訊[2026-12-01]:代重要子公司台興電子企業股份有限公司公告 董事長訂定114年除息基準日等相關事宜", "price_at_signal": null}
+{"date": "2026-12-02", "code": "3095", "source": "investor_conf", "level": "yellow", "signal": "及成(3095):法說會8天後召開|簡報摘要:公司提供多種精密零件方案、生產製程涵蓋金屬與塑膠加工、2026Q1-Q3營業收入較去年同期下滑", "price_at_signal": null}
+{"date": "2026-12-02", "code": "6282", "source": "leadflow", "level": "red", "signal": "康舒(6282) 無消息近漲停+10.0%(連2根,5日+36.8%),疑資訊先行資金|外資+投信近3日僅-222張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-02", "code": "1570", "source": "leadflow", "level": "red", "signal": "力肯(1570) 無消息近漲停+10.0%(量能4.3×,5日+9.8%),疑資訊先行資金|外資+投信近3日僅+15張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-02", "code": "6272", "source": "leadflow", "level": "red", "signal": "驊陞(6272) 無消息近漲停+9.8%(連3根,5日+32.9%),疑資訊先行資金|外資+投信近3日僅+8張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-02", "code": "8415", "source": "leadflow", "level": "red", "signal": "大國鋼(8415) 無消息近漲停+10.0%(量能5.2×,5日+22.3%),疑資訊先行資金|外資+投信近3日+1688張", "price_at_signal": null}
+{"date": "2026-12-02", "code": "6550", "source": "leadflow", "level": "red", "signal": "北極星藥業-KY(6550) 無消息近漲停+9.9%(連2根,5日+23.6%),疑資訊先行資金|外資+投信近3日僅+118張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-02", "code": "6908", "source": "leadflow", "level": "red", "signal": "宏碁遊戲-創(6908) 無消息近漲停+9.9%(連4根,5日+56.7%),疑資訊先行資金|外資+投信近3日僅+30張,法人未同步=隱形買盤", "price_at_signal": null}
