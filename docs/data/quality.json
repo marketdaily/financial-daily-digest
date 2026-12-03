@@ -4,7 +4,7 @@
   "subscribers": 50,
   "digest_clean_days_7d": "3/7",
   "fallback_7d": 14,
-  "social_posts_7d": 94
+  "social_posts_7d": 96
  },
  "digest": {
   "audit": {
@@ -14,7 +14,7 @@
    "fallback": 0,
    "personalization_failed": 0,
    "per_check": {
-    "tldr_too_short": 1
+    "verdict_monoculture": 1
    }
   },
   "trend": [
@@ -62,20 +62,6 @@
    }
   ],
   "shifts": [
-   {
-    "date": "2026-11-30",
-    "market": "us",
-    "start": "18:20:00",
-    "done": "20:19:18",
-    "lateness_min": 19.3,
-    "verdict": "late",
-    "llm_tiers": {
-     "gemini": 12,
-     "groq_free": 35,
-     "cf_free": 15,
-     "other_free70b": 19
-    }
-   },
    {
     "date": "2026-12-01",
     "market": "tw",
@@ -141,6 +127,19 @@
     "llm_tiers": {
      "gemini": 56
     }
+   },
+   {
+    "date": "2026-12-03",
+    "market": "us",
+    "start": "18:20:00",
+    "done": "20:01:23",
+    "lateness_min": 1.4,
+    "verdict": "on_time",
+    "llm_tiers": {
+     "gemini": 66,
+     "groq_free": 4,
+     "cf_free": 1
+    }
    }
   ]
  },
@@ -165,5 +164,5 @@
   "guard_alert_tw": true,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-03T08:08:00Z"
+ "generated_utc": "2026-12-03T12:08:02Z"
 }
