@@ -1,287 +1,287 @@
 {
- "updated": "2026-12-02",
- "n_rows": 1730,
- "n_interim": 414,
+ "updated": "2026-12-03",
+ "n_rows": 1736,
+ "n_interim": 411,
  "n_final": 80,
  "details": [
   {
+   "bond": "31414",
+   "date": "2026-08-07",
+   "age_d": 118,
+   "p_interim": 1.0,
+   "touched": true
+  },
+  {
+   "bond": "32191",
+   "date": "2026-08-07",
+   "age_d": 118,
+   "p_interim": 0.751,
+   "touched": true
+  },
+  {
+   "bond": "35122",
+   "date": "2026-08-07",
+   "age_d": 118,
+   "p_interim": 0.154,
+   "touched": false
+  },
+  {
    "bond": "47642",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.178,
+   "age_d": 118,
+   "p_interim": 0.179,
    "touched": false
   },
   {
    "bond": "49675",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.766,
+   "age_d": 118,
+   "p_interim": 0.767,
    "touched": false
   },
   {
    "bond": "55362",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.236,
+   "age_d": 118,
+   "p_interim": 0.238,
    "touched": false
   },
   {
    "bond": "55363",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.371,
+   "age_d": 118,
+   "p_interim": 0.372,
    "touched": false
   },
   {
    "bond": "65702",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.727,
+   "age_d": 118,
+   "p_interim": 0.728,
    "touched": false
   },
   {
    "bond": "66831",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.536,
+   "age_d": 118,
+   "p_interim": 0.537,
    "touched": true
   },
   {
    "bond": "69032",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.277,
+   "age_d": 118,
+   "p_interim": 0.279,
    "touched": false
   },
   {
    "bond": "81552",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.32,
+   "age_d": 118,
+   "p_interim": 0.322,
    "touched": false
   },
   {
    "bond": "81553",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.39,
+   "age_d": 118,
+   "p_interim": 0.392,
    "touched": false
   },
   {
    "bond": "84381",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.219,
+   "age_d": 118,
+   "p_interim": 0.22,
    "touched": false
   },
   {
    "bond": "89365",
    "date": "2026-08-07",
-   "age_d": 117,
-   "p_interim": 0.254,
+   "age_d": 118,
+   "p_interim": 0.256,
    "touched": false
   },
   {
    "bond": "82993",
    "date": "2026-08-07",
+   "age_d": 118,
+   "p_interim": 0.183,
+   "touched": false
+  },
+  {
+   "bond": "23031",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.276,
+   "touched": false
+  },
+  {
+   "bond": "30811",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.85,
+   "touched": true
+  },
+  {
+   "bond": "30812",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.752,
+   "touched": true
+  },
+  {
+   "bond": "31414",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 1.0,
+   "touched": true
+  },
+  {
+   "bond": "32191",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.75,
+   "touched": true
+  },
+  {
+   "bond": "35122",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.148,
+   "touched": false
+  },
+  {
+   "bond": "47642",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.186,
+   "touched": false
+  },
+  {
+   "bond": "49675",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.764,
+   "touched": false
+  },
+  {
+   "bond": "55362",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.232,
+   "touched": false
+  },
+  {
+   "bond": "55363",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.367,
+   "touched": false
+  },
+  {
+   "bond": "65702",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.725,
+   "touched": false
+  },
+  {
+   "bond": "66831",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.534,
+   "touched": true
+  },
+  {
+   "bond": "69032",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.273,
+   "touched": false
+  },
+  {
+   "bond": "81552",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.319,
+   "touched": false
+  },
+  {
+   "bond": "81553",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.389,
+   "touched": false
+  },
+  {
+   "bond": "84381",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.215,
+   "touched": false
+  },
+  {
+   "bond": "89365",
+   "date": "2026-08-08",
+   "age_d": 117,
+   "p_interim": 0.25,
+   "touched": false
+  },
+  {
+   "bond": "82993",
+   "date": "2026-08-08",
    "age_d": 117,
    "p_interim": 0.181,
    "touched": false
   },
   {
    "bond": "23031",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 116,
    "p_interim": 0.274,
    "touched": false
   },
   {
    "bond": "30811",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 116,
    "p_interim": 0.849,
    "touched": true
   },
   {
    "bond": "30812",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 116,
    "p_interim": 0.751,
    "touched": true
   },
   {
    "bond": "31414",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 116,
    "p_interim": 1.0,
    "touched": true
   },
   {
    "bond": "32191",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 116,
    "p_interim": 0.749,
    "touched": true
   },
   {
    "bond": "35122",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 116,
    "p_interim": 0.146,
    "touched": false
   },
   {
    "bond": "47642",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 116,
    "p_interim": 0.184,
-   "touched": false
-  },
-  {
-   "bond": "49675",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.763,
-   "touched": false
-  },
-  {
-   "bond": "55362",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.23,
-   "touched": false
-  },
-  {
-   "bond": "55363",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.365,
-   "touched": false
-  },
-  {
-   "bond": "65702",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.724,
-   "touched": false
-  },
-  {
-   "bond": "66831",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.533,
-   "touched": true
-  },
-  {
-   "bond": "69032",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.272,
-   "touched": false
-  },
-  {
-   "bond": "81552",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.317,
-   "touched": false
-  },
-  {
-   "bond": "81553",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.387,
-   "touched": false
-  },
-  {
-   "bond": "84381",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.214,
-   "touched": false
-  },
-  {
-   "bond": "89365",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.248,
-   "touched": false
-  },
-  {
-   "bond": "82993",
-   "date": "2026-08-08",
-   "age_d": 116,
-   "p_interim": 0.18,
-   "touched": false
-  },
-  {
-   "bond": "23031",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.273,
-   "touched": false
-  },
-  {
-   "bond": "30811",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.849,
-   "touched": true
-  },
-  {
-   "bond": "30812",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.75,
-   "touched": true
-  },
-  {
-   "bond": "31414",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 1.0,
-   "touched": true
-  },
-  {
-   "bond": "32191",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.749,
-   "touched": true
-  },
-  {
-   "bond": "35122",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.144,
-   "touched": false
-  },
-  {
-   "bond": "47642",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.183,
-   "touched": false
-  },
-  {
-   "bond": "49675",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.762,
-   "touched": false
-  },
-  {
-   "bond": "55362",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.228,
-   "touched": false
-  },
-  {
-   "bond": "55363",
-   "date": "2026-08-09",
-   "age_d": 115,
-   "p_interim": 0.363,
    "touched": false
   }
  ],
@@ -384,10 +384,10 @@
   },
   "caveat": "universe=現存發行公司(倖存者偏差);判定閘門一律用 band_lo(最差年份);live 帳本 predictions.jsonl 持續對答案;G1_brier.oos_brier_cal 是「假設全列都拿到校準」的理想值,實際部署有 oos_frac_out_of_domain 比例落回未校準 raw(見 cb_ledger.py),誠實部署量測見 oos_brier_cal_deployment_realistic"
  },
- "brier_interim": 0.134,
+ "brier_interim": 0.1336,
  "coin_flip_brier": 0.25,
- "avg_pred_interim": 0.3731,
- "realized_interim": 0.1932,
+ "avg_pred_interim": 0.3739,
+ "realized_interim": 0.1946,
  "shrink": 0.6,
  "note": "樣本 2 筆 <20,校準閘門未開(小樣本校準=雜訊)",
  "final_hit_rate": 1.0,

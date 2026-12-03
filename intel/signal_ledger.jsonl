@@ -1903,3 +1903,12 @@
 {"date": "2026-12-02", "code": "8415", "source": "leadflow", "level": "red", "signal": "大國鋼(8415) 無消息近漲停+10.0%(量能5.2×,5日+22.3%),疑資訊先行資金|外資+投信近3日+1688張", "price_at_signal": null}
 {"date": "2026-12-02", "code": "6550", "source": "leadflow", "level": "red", "signal": "北極星藥業-KY(6550) 無消息近漲停+9.9%(連2根,5日+23.6%),疑資訊先行資金|外資+投信近3日僅+118張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-12-02", "code": "6908", "source": "leadflow", "level": "red", "signal": "宏碁遊戲-創(6908) 無消息近漲停+9.9%(連4根,5日+56.7%),疑資訊先行資金|外資+投信近3日僅+30張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-03", "code": "2313", "source": "twse_notetrans", "level": "yellow", "signal": "華通(2313):注意累計異常:115年12月1日至115年12月2日連續二次(逼近處置門檻)", "price_at_signal": null}
+{"date": "2026-12-03", "code": "6725", "source": "institutional", "level": "yellow", "signal": "矽科宏晟(6725):法人 20 日淨賣超 -235 張(未成連續型態)", "price_at_signal": null}
+{"date": "2026-12-03", "code": "7740", "source": "tw_rank", "level": "yellow", "signal": "熙特爾-創(7740) 今日漲幅排行第7(+10.0%),異常活躍", "price_at_signal": null}
+{"date": "2026-12-03", "code": "6223", "source": "leadflow", "level": "red", "signal": "旺矽(6223) 無消息近漲停+10.0%(連3根,5日+23.0%),疑資訊先行資金|外資+投信近3日僅+469張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-03", "code": "6811", "source": "leadflow", "level": "yellow", "signal": "宏碁資訊(6811) 無消息近漲停+10.0%(量能1.9×,5日+17.0%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-12-03", "code": "6752", "source": "leadflow", "level": "red", "signal": "叡揚(6752) 無消息近漲停+10.0%(量能3.5×,5日+19.5%),疑資訊先行資金|外資+投信近3日僅+38張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-03", "code": "6156", "source": "leadflow", "level": "yellow", "signal": "松上(6156) 無消息近漲停+10.0%(量能2.5×,5日+15.2%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-12-03", "code": "7827", "source": "leadflow", "level": "red", "signal": "漢康-KY創(7827) 無消息近漲停+9.2%(連3根,5日+7.0%),疑資訊先行資金|外資+投信近3日+1206張", "price_at_signal": null}
+{"date": "2026-12-03", "code": "6922", "source": "investor_conf", "level": "red", "signal": "宸曜(6922):法說會5天內召開(波動事件窗口逼近)", "price_at_signal": null}
