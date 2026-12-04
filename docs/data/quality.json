@@ -63,20 +63,6 @@
   ],
   "shifts": [
    {
-    "date": "2026-12-01",
-    "market": "us",
-    "start": "18:20:00",
-    "done": "20:23:46",
-    "lateness_min": 23.8,
-    "verdict": "late",
-    "llm_tiers": {
-     "gemini": 18,
-     "groq_free": 22,
-     "cf_free": 15,
-     "other_free70b": 14
-    }
-   },
-   {
     "date": "2026-12-02",
     "market": "tw",
     "start": "05:20:02",
@@ -139,6 +125,18 @@
      "groq_free": 1,
      "cf_free": 1
     }
+   },
+   {
+    "date": "2026-12-04",
+    "market": "us",
+    "start": "18:20:00",
+    "done": null,
+    "lateness_min": null,
+    "verdict": "incomplete",
+    "llm_tiers": {
+     "gemini": 6,
+     "groq_free": 1
+    }
    }
   ]
  },
@@ -163,5 +161,5 @@
   "guard_alert_tw": true,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-04T06:08:00Z"
+ "generated_utc": "2026-12-04T10:38:01Z"
 }
