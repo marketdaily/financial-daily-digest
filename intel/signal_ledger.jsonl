@@ -1932,3 +1932,9 @@
 {"date": "2026-12-04", "code": "6236", "source": "leadflow", "level": "red", "signal": "中湛(6236) 無消息近漲停+10.0%(量能11.2×,5日-10.7%),疑資訊先行資金|外資+投信近3日僅-1張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-12-04", "code": "8234", "source": "leadflow", "level": "red", "signal": "新漢(8234) 無消息近漲停+9.9%(量能5.2×,5日+32.6%),疑資訊先行資金|外資+投信近3日僅+401張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-12-04", "code": "6791", "source": "leadflow", "level": "yellow", "signal": "虎門科技(6791) 無消息近漲停+9.9%(量能1.5×,5日+11.1%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-12-05", "code": "2455", "source": "sbl", "level": "yellow", "signal": "全新(2455):機構借券賣出5日增12.2%(溫和加碼放空)", "price_at_signal": null}
+{"date": "2026-12-05", "code": "6870", "source": "sbl", "level": "yellow", "signal": "騰雲(6870):機構借券賣出5日遽減-43.0%(回補潮,空頭力道減弱)", "price_at_signal": null}
+{"date": "2026-12-05", "code": "6870", "source": "holders", "level": "yellow", "signal": "騰雲(6870):千張大戶持股比週減-3.87個百分點(大戶出脫,籌碼鬆動)", "price_at_signal": null}
+{"date": "2026-12-05", "code": "8358", "source": "holders", "level": "red", "signal": "金居(8358):千張大戶持股比週增1.35個百分點(大戶顯著加碼)", "price_at_signal": null}
+{"date": "2026-12-05", "code": "6414", "source": "mops_news", "level": "yellow", "signal": "樺漢(6414) 重訊[2026-12-04]:代子公司Kontron AG公告新增資金貸與達 公開發行公司資金貸與及背書保證處理準則 第二十二條第一項第三款公告", "price_at_signal": null}
+{"date": "2026-12-05", "code": "3095", "source": "investor_conf", "level": "red", "signal": "及成(3095):法說會5天內召開(波動事件窗口逼近)|簡報摘要:公司提供多種精密零件和組件方案、產品應用範圍廣泛，包括行動裝置、相機、工業電腦及車用/醫療領域、生產製程涵蓋金屬沖壓、塑膠射出等技術", "price_at_signal": null}
