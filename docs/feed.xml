@@ -6,7 +6,7 @@
   <atom:link href="https://marketdaily.ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>MarketDaily 個股深度分析 — 美股、台股長尾主題,每週更新。</description>
   <language>zh-tw</language>
-  <lastBuildDate>Mon, 30 Nov 2026 16:35:39 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 16:30:55 +0800</lastBuildDate>
   <ttl>720</ttl>
   <generator>MarketDaily blog_feed.py</generator>
   <image>
@@ -14,6 +14,46 @@
     <title>MarketDaily 個股分析</title>
     <link>https://marketdaily.ai/blog/</link>
   </image>
+  <item>
+    <title>蘋果 AAPL 配息政策解析：2026 年存股族該如何評估這檔科技巨頭？</title>
+    <link>https://marketdaily.ai/blog/aapl-配息政策解析-202612?utm_source=rss&amp;utm_medium=feed&amp;utm_content=aapl-配息政策解析-202612</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/aapl-配息政策解析-202612</guid>
+    <pubDate>Mon, 07 Dec 2026 16:30:55 +0800</pubDate>
+    <description>想在 2026 年布局美股卻不知從何下手？蘋果（AAPL）作為全球市值最大的企業之一，其蘋果 AAPL 配息政策解析一直是存股族與價值投資人關注的焦點。</description>
+    <category>AAPL</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/aapl-配息政策解析-202612.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/aapl-配息政策解析-202612.png" medium="image"/>
+  </item>
+  <item>
+    <title>騰雲(6870) 多方籌碼訊號同日觀察：公開資訊的巧合與解析</title>
+    <link>https://marketdaily.ai/blog/6870-confluence-20261206?utm_source=rss&amp;utm_medium=feed&amp;utm_content=6870-confluence-20261206</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/6870-confluence-20261206</guid>
+    <pubDate>Mon, 07 Dec 2026 16:30:50 +0800</pubDate>
+    <description>在台股日常追蹤中，投資人常會透過各大免費公開資訊平台檢視市場動向。當特定個股在同一天內，有多個獨立的免費公開籌碼與官方資訊來源同時出現訊號時，往往會吸引市場目光。</description>
+    <category>6870</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/6870-confluence-20261206.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/6870-confluence-20261206.png" medium="image"/>
+  </item>
+  <item>
+    <title>台達電(2308) 法說會前哨：已公開揭露重點與市場關注方向</title>
+    <link>https://marketdaily.ai/blog/2308-event-20261207?utm_source=rss&amp;utm_medium=feed&amp;utm_content=2308-event-20261207</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/2308-event-20261207</guid>
+    <pubDate>Mon, 07 Dec 2026 16:30:44 +0800</pubDate>
+    <description>台達電（2308）即將於 2026-12-07 舉辦法人說明會。本次說明會主要是受元大證券邀請，將向法人投資者詳細說明該公司 115 年第 3 季的財務報告相關資訊。</description>
+    <category>2308</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/2308-event-20261207.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/2308-event-20261207.png" medium="image"/>
+  </item>
+  <item>
+    <title>ETF跟股票差在哪 適合誰 2026：新手投資新手村必看全解析</title>
+    <link>https://marketdaily.ai/blog/term-ETF-與個股差異-202612?utm_source=rss&amp;utm_medium=feed&amp;utm_content=term-ETF-與個股差異-202612</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/term-ETF-與個股差異-202612</guid>
+    <pubDate>Mon, 07 Dec 2026 16:30:32 +0800</pubDate>
+    <description>剛踏入投資領域時，許多人常聽到周遭朋友在討論「買台積電」或「買0050」，這兩者到底有什麼根本上的不同？對於2026年想開始理財的新手來說，搞懂ETF跟股票差在哪 適合誰 2026的關鍵核心，是決定你資產穩健增長的第一步。</description>
+    <category>TERM</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/term-ETF-與個股差異-202612.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/term-ETF-與個股差異-202612.png" medium="image"/>
+  </item>
   <item>
     <title>台達電 (2308) 競爭優勢與護城河：電動車、AI 趨勢下的成長動能</title>
     <link>https://marketdaily.ai/blog/2308-競爭優勢與護城河-202611?utm_source=rss&amp;utm_medium=feed&amp;utm_content=2308-競爭優勢與護城河-202611</link>
