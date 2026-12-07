@@ -139,7 +139,7 @@
   "us": null
  },
  "sitescan": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "fails": 0,
   "first_scan_fails": null,
   "fixed_in_place": false
@@ -150,5 +150,5 @@
   "guard_alert_tw": true,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-07T00:08:01Z"
+ "generated_utc": "2026-12-07T00:38:00Z"
 }
