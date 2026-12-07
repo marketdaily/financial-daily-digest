@@ -4,7 +4,7 @@
   "subscribers": 50,
   "digest_clean_days_7d": "4/7",
   "fallback_7d": 12,
-  "social_posts_7d": 89
+  "social_posts_7d": 90
  },
  "digest": {
   "audit": null,
@@ -135,7 +135,7 @@
   "disabled": false
  },
  "postcheck": {
-  "tw": null,
+  "tw": 0,
   "us": null
  },
  "sitescan": {
@@ -147,8 +147,8 @@
  "flags": {
   "hb_miss_tw": false,
   "hb_miss_us": false,
-  "guard_alert_tw": false,
+  "guard_alert_tw": true,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-06T22:08:01Z"
+ "generated_utc": "2026-12-07T00:08:01Z"
 }
