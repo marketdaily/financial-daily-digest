@@ -2,6 +2,72 @@
   "_comment": "日報自動裂變候選佇列(P2.5打法6資料層)——只含公版存檔結構化數字區塊萃取的短文,發文前仍須逐字核對 caption_zh(feedback_social_post_verify)。本檔不會被自動發文流程讀取。",
   "candidates": [
     {
+      "date": "2026-12-07",
+      "variant": "us",
+      "indicators": [
+        {
+          "label": "VIX 恐慌指數",
+          "value": "21.77",
+          "sub": "警戒"
+        },
+        {
+          "label": "恐貪指數",
+          "value": "45/100",
+          "sub": "Neutral"
+        },
+        {
+          "label": "美國10年債",
+          "value": "5.02%",
+          "sub": "升息預期參考"
+        },
+        {
+          "label": "黃金 / 原油",
+          "value": "$3807.5",
+          "sub": "漲跌+0.64%"
+        },
+        {
+          "label": "USD/TWD 匯率",
+          "value": "32.97",
+          "sub": "台幣貶值"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "XLV 醫療",
+          "move": "▲ +1.57%",
+          "pct": 1.57
+        },
+        {
+          "name": "XLP 必需消費",
+          "move": "▲ +1.00%",
+          "pct": 1.0
+        },
+        {
+          "name": "XLE 能源",
+          "move": "▲ +0.13%",
+          "pct": 0.13
+        },
+        {
+          "name": "XLC 通訊",
+          "move": "▼ -0.55%",
+          "pct": -0.55
+        },
+        {
+          "name": "XLY 非必需消費",
+          "move": "▼ -0.68%",
+          "pct": -0.68
+        },
+        {
+          "name": "XLK 科技",
+          "move": "▼ -3.76%",
+          "pct": -3.76
+        }
+      ],
+      "caption_zh": "📊 2026-12-07 美股盤後市場脈搏\nVIX 21.77(警戒) · 恐貪指數 45/100(Neutral) · 美10年債 5.02% · USD/TWD 32.97\n板塊輪動:XLV 醫療 領漲 ▲ +1.57%、XLK 科技 重挫 ▼ -3.76%\n完整日報 → link in bio",
+      "caption_len": 150,
+      "source_archive": "docs/output/digest_2026-12-07_us.html"
+    },
+    {
       "date": "2026-12-04",
       "variant": "us",
       "indicators": [
