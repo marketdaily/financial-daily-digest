@@ -1,96 +1,96 @@
 {
   "stats": {
-    "generated_at": "2026-12-07T08:29:59",
+    "generated_at": "2026-12-08T08:32:10",
     "horizon": "5d",
     "records_since": "2026-06-12",
-    "days_covered": 137,
-    "total_records": 5907,
-    "judged_records": 3967,
+    "days_covered": 138,
+    "total_records": 5880,
+    "judged_records": 4067,
     "one_day": {
-      "a_count": 940,
-      "a_wins": 652,
-      "a_rate": 69.4,
-      "c_count": 3690,
-      "c_wins": 2214,
-      "c_rate": 60.0
+      "a_count": 930,
+      "a_wins": 615,
+      "a_rate": 66.1,
+      "c_count": 3691,
+      "c_wins": 2368,
+      "c_rate": 64.2
     },
     "monthly": {
-      "a_count": 548,
-      "a_wins": 286,
-      "a_rate": 52.2,
+      "a_count": 509,
+      "a_wins": 282,
+      "a_rate": 55.4,
       "a_ci95": [
-        48.0,
-        56.3
+        51.1,
+        59.7
       ],
-      "a_pending": 456,
-      "c_count": 1389,
-      "c_wins": 1101,
-      "c_rate": 79.3,
+      "a_pending": 465,
+      "c_count": 1332,
+      "c_wins": 1105,
+      "c_rate": 83.0,
       "c_ci95": [
-        77.1,
-        81.3
+        80.8,
+        84.9
       ],
-      "c_pending": 2610
+      "c_pending": 2685
     },
     "quarterly": {
-      "a_count": 0,
-      "a_wins": 0,
-      "a_rate": 0.0,
+      "a_count": 94,
+      "a_wins": 51,
+      "a_rate": 54.3,
       "a_ci95": [
-        0.0,
-        0.0
+        44.2,
+        64.0
       ],
-      "a_pending": 1004,
-      "c_count": 0,
-      "c_wins": 0,
-      "c_rate": 0.0,
+      "a_pending": 880,
+      "c_count": 154,
+      "c_wins": 114,
+      "c_rate": 74.0,
       "c_ci95": [
-        0.0,
-        0.0
+        66.6,
+        80.3
       ],
-      "c_pending": 3999
+      "c_pending": 3863
     },
     "holder": {
       "note": "持有者框架建議(用戶自填進場成本):judge_holder 獨立結算,不計入 A/C 頭條",
-      "count": 715,
-      "wins": 403,
-      "rate": 56.4,
+      "count": 727,
+      "wins": 418,
+      "rate": 57.5,
       "ci95": [
-        52.7,
-        60.0
+        53.9,
+        61.0
       ],
-      "pending": 189
+      "pending": 162
     },
-    "a_count": 797,
-    "a_wins": 377,
-    "a_rate": 47.3,
+    "a_count": 795,
+    "a_wins": 378,
+    "a_rate": 47.5,
     "a_ci95": [
-      43.9,
-      50.8
+      44.1,
+      51.0
     ],
-    "c_count": 3170,
-    "c_wins": 2073,
-    "c_rate": 65.4,
+    "c_count": 3272,
+    "c_wins": 2204,
+    "c_rate": 67.4,
     "c_ci95": [
-      63.7,
-      67.0
+      65.7,
+      68.9
     ],
     "calibration": {
-      "n": 797,
-      "brier": 0.2611,
+      "n": 795,
+      "brier": 0.26,
       "coin_flip_brier": 0.25,
       "bins": {
         "51-60": {
-          "n": 275,
-          "hit_rate": 58.9
+          "n": 269,
+          "hit_rate": 58.4
         },
         "61-70": {
-          "n": 56,
-          "hit_rate": 21.4
+          "n": 52,
+          "hit_rate": 23.1
         },
         "<=50": {
-          "n": 407,
-          "hit_rate": 43.7
+          "n": 415,
+          "hit_rate": 44.3
         },
         ">70": {
           "n": 59,
@@ -100,136 +100,136 @@
     },
     "by_regime": {
       "up": {
-        "a_count": 159,
-        "a_wins": 56,
-        "a_rate": 35.2,
+        "a_count": 177,
+        "a_wins": 66,
+        "a_rate": 37.3,
         "ci95": [
-          28.2,
-          42.9
+          30.5,
+          44.6
         ]
       },
       "down": {
-        "a_count": 319,
-        "a_wins": 160,
+        "a_count": 309,
+        "a_wins": 155,
         "a_rate": 50.2,
         "ci95": [
-          44.7,
-          55.6
+          44.6,
+          55.7
         ]
       }
     },
     "by_market": {
       "tw": {
-        "a_count": 352,
-        "a_wins": 154,
-        "a_rate": 43.8,
+        "a_count": 354,
+        "a_wins": 148,
+        "a_rate": 41.8,
         "a_ci95": [
-          38.7,
-          49.0
+          36.8,
+          47.0
         ],
-        "c_count": 1638,
-        "c_wins": 994,
-        "c_rate": 60.7,
+        "c_count": 1727,
+        "c_wins": 1112,
+        "c_rate": 64.4,
         "c_ci95": [
-          58.3,
-          63.0
+          62.1,
+          66.6
         ],
         "era": {
           "since": "2026-06-12",
-          "a_count": 352,
-          "a_wins": 154,
-          "a_rate": 43.8,
+          "a_count": 354,
+          "a_wins": 148,
+          "a_rate": 41.8,
           "a_ci95_day_cluster": [
-            33.9,
-            55.1
+            31.7,
+            52.7
           ],
-          "c_count": 1638,
-          "c_wins": 994,
-          "c_rate": 60.7,
+          "c_count": 1727,
+          "c_wins": 1112,
+          "c_rate": 64.4,
           "c_ci95_day_cluster": [
-            47.3,
-            75.1
+            51.9,
+            78.6
           ],
-          "days": 123
+          "days": 125
         }
       },
       "us": {
-        "a_count": 445,
-        "a_wins": 223,
-        "a_rate": 50.1,
+        "a_count": 441,
+        "a_wins": 230,
+        "a_rate": 52.2,
         "a_ci95": [
-          45.5,
-          54.7
+          47.5,
+          56.8
         ],
-        "c_count": 1532,
-        "c_wins": 1079,
-        "c_rate": 70.4,
+        "c_count": 1545,
+        "c_wins": 1092,
+        "c_rate": 70.7,
         "c_ci95": [
-          68.1,
-          72.7
+          68.4,
+          72.9
         ],
         "era": {
           "since": "2026-06-12",
-          "a_count": 445,
-          "a_wins": 223,
-          "a_rate": 50.1,
+          "a_count": 441,
+          "a_wins": 230,
+          "a_rate": 52.2,
           "a_ci95_day_cluster": [
-            42.8,
-            58.6
+            45.8,
+            59.8
           ],
-          "c_count": 1532,
-          "c_wins": 1079,
-          "c_rate": 70.4,
+          "c_count": 1545,
+          "c_wins": 1092,
+          "c_rate": 70.7,
           "c_ci95_day_cluster": [
             60.2,
-            80.8
+            80.9
           ],
-          "days": 129
+          "days": 131
         }
       }
     },
     "era": {
       "note": "僅計 2026-06-12 起(結構prior+校準信心上線後)的現行模型;信心反推(_calibrated_confidence)應以此為準,避免舊世代反指標數據汙染",
       "since": "2026-06-12",
-      "a_count": 797,
-      "a_wins": 377,
-      "a_rate": 47.3,
+      "a_count": 795,
+      "a_wins": 378,
+      "a_rate": 47.5,
       "a_ci95_day_cluster": [
-        40.2,
-        55.5
+        41.0,
+        55.2
       ],
-      "c_count": 3170,
-      "c_wins": 2073,
-      "c_rate": 65.4,
+      "c_count": 3272,
+      "c_wins": 2204,
+      "c_rate": 67.4,
       "c_ci95_day_cluster": [
-        54.4,
-        77.3
+        55.9,
+        78.4
       ],
       "by_regime": {
         "up": {
-          "a_count": 159,
-          "a_wins": 56,
-          "a_rate": 35.2,
+          "a_count": 177,
+          "a_wins": 66,
+          "a_rate": 37.3,
           "a_ci95": [
-            28.2,
-            42.9
+            30.5,
+            44.6
           ]
         },
         "down": {
-          "a_count": 319,
-          "a_wins": 160,
+          "a_count": 309,
+          "a_wins": 155,
           "a_rate": 50.2,
           "a_ci95": [
-            44.7,
-            55.6
+            44.6,
+            55.7
           ]
         }
       },
       "by_verdict_regime": {
         "buy|up": {
-          "count": 40,
-          "wins": 11,
-          "rate": 27.5,
+          "count": 47,
+          "wins": 12,
+          "rate": 25.5,
           "status": null
         },
         "buy|down": {
@@ -239,19 +239,19 @@
           "status": null
         },
         "hold|up": {
-          "count": 119,
-          "wins": 45,
-          "rate": 37.8,
+          "count": 130,
+          "wins": 54,
+          "rate": 41.5,
           "status": null
         },
         "hold|down": {
-          "count": 248,
-          "wins": 140,
-          "rate": 56.5,
+          "count": 238,
+          "wins": 135,
+          "rate": 56.7,
           "status": null
         },
         "sell|up": {
-          "count": 9,
+          "count": 10,
           "wins": 7,
           "rate": null,
           "status": "insufficient_data"
@@ -263,15 +263,15 @@
           "status": null
         },
         "wait|up": {
-          "count": 604,
-          "wins": 482,
-          "rate": 79.8,
+          "count": 722,
+          "wins": 586,
+          "rate": 81.2,
           "status": null
         },
         "wait|down": {
-          "count": 1782,
-          "wins": 1104,
-          "rate": 62.0,
+          "count": 1751,
+          "wins": 1077,
+          "rate": 61.5,
           "status": null
         }
       },
@@ -299,17 +299,17 @@
             "status": "insufficient_data"
           },
           "buy|dn": {
-            "count": 41,
+            "count": 36,
             "wins": 4,
             "days": 8,
-            "rate": 9.8,
+            "rate": 11.1,
             "status": null
           },
           "buy|up": {
-            "count": 19,
-            "wins": 4,
-            "days": 11,
-            "rate": 21.1,
+            "count": 25,
+            "wins": 7,
+            "days": 13,
+            "rate": 28.0,
             "status": null
           },
           "hold|dn_deep": {
@@ -320,17 +320,17 @@
             "status": null
           },
           "hold|dn": {
-            "count": 114,
-            "wins": 64,
+            "count": 105,
+            "wins": 60,
             "days": 22,
-            "rate": 56.1,
+            "rate": 57.1,
             "status": null
           },
           "hold|up": {
-            "count": 77,
-            "wins": 38,
-            "days": 12,
-            "rate": 49.4,
+            "count": 87,
+            "wins": 42,
+            "days": 14,
+            "rate": 48.3,
             "status": null
           },
           "sell|dn_deep": {
@@ -341,17 +341,17 @@
             "status": "insufficient_data"
           },
           "sell|dn": {
-            "count": 15,
-            "wins": 11,
-            "days": 8,
-            "rate": 73.3,
-            "status": null
+            "count": 14,
+            "wins": 10,
+            "days": 7,
+            "rate": null,
+            "status": "insufficient_data"
           },
           "sell|up": {
-            "count": 20,
+            "count": 21,
             "wins": 15,
-            "days": 6,
-            "rate": 75.0,
+            "days": 7,
+            "rate": 71.4,
             "status": null
           },
           "wait|dn_deep": {
@@ -362,17 +362,17 @@
             "status": null
           },
           "wait|dn": {
-            "count": 562,
-            "wins": 345,
+            "count": 523,
+            "wins": 307,
             "days": 24,
-            "rate": 61.4,
+            "rate": 58.7,
             "status": null
           },
           "wait|up": {
-            "count": 528,
-            "wins": 380,
-            "days": 26,
-            "rate": 72.0,
+            "count": 656,
+            "wins": 490,
+            "days": 28,
+            "rate": 74.7,
             "status": null
           }
         },
@@ -385,38 +385,38 @@
             "status": "insufficient_data"
           },
           "buy|dn": {
-            "count": 48,
+            "count": 44,
             "wins": 15,
             "days": 12,
-            "rate": 31.2,
+            "rate": 34.1,
             "status": null
           },
           "buy|up": {
-            "count": 36,
-            "wins": 17,
-            "days": 12,
-            "rate": 47.2,
+            "count": 43,
+            "wins": 18,
+            "days": 14,
+            "rate": 41.9,
             "status": null
           },
           "hold|dn_deep": {
-            "count": 62,
-            "wins": 42,
+            "count": 52,
+            "wins": 37,
             "days": 8,
-            "rate": 67.7,
+            "rate": 71.2,
             "status": null
           },
           "hold|dn": {
-            "count": 108,
-            "wins": 51,
+            "count": 93,
+            "wins": 50,
             "days": 21,
-            "rate": 47.2,
+            "rate": 53.8,
             "status": null
           },
           "hold|up": {
-            "count": 96,
-            "wins": 43,
-            "days": 17,
-            "rate": 44.8,
+            "count": 114,
+            "wins": 55,
+            "days": 19,
+            "rate": 48.2,
             "status": null
           },
           "sell|dn_deep": {
@@ -434,51 +434,51 @@
             "status": "insufficient_data"
           },
           "sell|up": {
-            "count": 5,
+            "count": 6,
             "wins": 3,
-            "days": 4,
+            "days": 5,
             "rate": null,
             "status": "insufficient_data"
           },
           "wait|dn_deep": {
-            "count": 376,
-            "wins": 217,
+            "count": 345,
+            "wins": 190,
             "days": 11,
-            "rate": 57.7,
+            "rate": 55.1,
             "status": null
           },
           "wait|dn": {
-            "count": 487,
-            "wins": 364,
+            "count": 452,
+            "wins": 331,
             "days": 23,
-            "rate": 74.7,
+            "rate": 73.2,
             "status": null
           },
           "wait|up": {
-            "count": 498,
-            "wins": 375,
-            "days": 23,
-            "rate": 75.3,
+            "count": 576,
+            "wins": 448,
+            "days": 25,
+            "rate": 77.8,
             "status": null
           }
         }
       },
       "calibration": {
-        "n": 797,
-        "brier": 0.2611,
+        "n": 795,
+        "brier": 0.26,
         "coin_flip_brier": 0.25,
         "bins": {
           "51-60": {
-            "n": 275,
-            "hit_rate": 58.9
+            "n": 269,
+            "hit_rate": 58.4
           },
           "61-70": {
-            "n": 56,
-            "hit_rate": 21.4
+            "n": 52,
+            "hit_rate": 23.1
           },
           "<=50": {
-            "n": 407,
-            "hit_rate": 43.7
+            "n": 415,
+            "hit_rate": 44.3
           },
           ">70": {
             "n": 59,
@@ -486,16 +486,16 @@
           }
         }
       },
-      "days": 129
+      "days": 131
     },
     "plan_sim": {
       "note": "照卡片買價/目標/停損操作的模擬(僅日收盤近似,無盤中價,觸發偏保守)",
-      "simulated": 247,
-      "no_fill": 145,
-      "pending": 24,
+      "simulated": 260,
+      "no_fill": 136,
+      "pending": 43,
       "hit_target": 9,
-      "hit_stop": 55,
-      "expired": 14,
+      "hit_stop": 56,
+      "expired": 16,
       "avg_ret_pct": -3.37,
       "expectancy_note": "勝率≠獲利,avg_ret_pct(每筆平均報酬)才是期望值",
       "by_day": [
@@ -552,7 +552,7 @@
           "d": "2026-07-09",
           "n_cards": 2,
           "rets": [
-            0.81
+            1.42
           ]
         },
         {
@@ -612,7 +612,7 @@
           "d": "2026-08-07",
           "n_cards": 1,
           "rets": [
-            -2.34
+            0.6
           ]
         },
         {
@@ -783,12 +783,10 @@
         },
         {
           "d": "2026-10-24",
-          "n_cards": 13,
+          "n_cards": 4,
           "rets": [
             4.61,
-            -6.8,
-            -2.7,
-            -11.67
+            -6.8
           ]
         },
         {
@@ -849,9 +847,11 @@
         },
         {
           "d": "2026-11-19",
-          "n_cards": 1,
+          "n_cards": 3,
           "rets": [
-            6.85
+            6.85,
+            3.42,
+            2.01
           ]
         },
         {
@@ -878,23 +878,20 @@
         },
         {
           "d": "2026-12-02",
-          "n_cards": 9,
+          "n_cards": 7,
+          "rets": [
+            -14.05,
+            -9.26,
+            -9.97
+          ]
+        },
+        {
+          "d": "2026-12-04",
+          "n_cards": 3,
           "rets": []
         }
       ],
       "trades": [
-        {
-          "c": "2026-08-07",
-          "e": "2026-09-07",
-          "x": "2026-09-21",
-          "ret": -2.34
-        },
-        {
-          "c": "2026-07-09",
-          "e": "2026-09-07",
-          "x": "2026-09-21",
-          "ret": 0.81
-        },
         {
           "c": "2026-08-28",
           "e": "2026-09-08",
@@ -903,6 +900,12 @@
         },
         {
           "c": "2026-08-17",
+          "e": "2026-09-08",
+          "x": "2026-09-22",
+          "ret": 0.6
+        },
+        {
+          "c": "2026-08-07",
           "e": "2026-09-08",
           "x": "2026-09-22",
           "ret": 0.6
@@ -966,6 +969,12 @@
           "e": "2026-09-09",
           "x": "2026-09-23",
           "ret": 1.82
+        },
+        {
+          "c": "2026-07-09",
+          "e": "2026-09-09",
+          "x": "2026-09-23",
+          "ret": 1.42
         },
         {
           "c": "2026-09-28",
@@ -1154,12 +1163,6 @@
           "ret": -11.67
         },
         {
-          "c": "2026-10-24",
-          "e": "2026-10-28",
-          "x": "2026-11-05",
-          "ret": -11.67
-        },
-        {
           "c": "2026-10-26",
           "e": "2026-10-29",
           "x": "2026-11-02",
@@ -1167,12 +1170,6 @@
         },
         {
           "c": "2026-10-26",
-          "e": "2026-10-30",
-          "x": "2026-11-03",
-          "ret": -2.7
-        },
-        {
-          "c": "2026-10-24",
           "e": "2026-10-30",
           "x": "2026-11-03",
           "ret": -2.7
@@ -1346,10 +1343,40 @@
           "ret": 6.85
         },
         {
+          "c": "2026-11-19",
+          "e": "2026-11-20",
+          "x": "2026-12-07",
+          "ret": 3.42
+        },
+        {
+          "c": "2026-11-19",
+          "e": "2026-11-20",
+          "x": "2026-12-07",
+          "ret": 2.01
+        },
+        {
           "c": "2026-11-24",
           "e": "2026-11-25",
           "x": "2026-12-01",
           "ret": 11.66
+        },
+        {
+          "c": "2026-12-02",
+          "e": "2026-12-03",
+          "x": "2026-12-07",
+          "ret": -14.05
+        },
+        {
+          "c": "2026-12-02",
+          "e": "2026-12-04",
+          "x": "2026-12-07",
+          "ret": -9.26
+        },
+        {
+          "c": "2026-12-02",
+          "e": "2026-12-04",
+          "x": "2026-12-07",
+          "ret": -9.97
         }
       ]
     },
@@ -1357,39 +1384,39 @@
       "note": "降級卡雙軌結算:shown=降級後顯示判斷勝率,blocked=若沒降級原判斷勝率;shown>blocked=閘門擋對",
       "gates": {
         "autogate": {
-          "n": 25,
-          "shown_wins": 18,
-          "blocked_wins": 14,
-          "shown_rate": 72.0,
-          "blocked_rate": 56.0
+          "n": 22,
+          "shown_wins": 17,
+          "blocked_wins": 11,
+          "shown_rate": 77.3,
+          "blocked_rate": 50.0
         },
         "oversold": {
           "n": 274,
-          "shown_wins": 173,
-          "blocked_wins": 147,
-          "shown_rate": 63.1,
-          "blocked_rate": 53.6
+          "shown_wins": 171,
+          "blocked_wins": 148,
+          "shown_rate": 62.4,
+          "blocked_rate": 54.0
         },
         "overnight": {
           "n": 135,
-          "shown_wins": 111,
-          "blocked_wins": 37,
-          "shown_rate": 82.2,
-          "blocked_rate": 27.4
+          "shown_wins": 112,
+          "blocked_wins": 36,
+          "shown_rate": 83.0,
+          "blocked_rate": 26.7
         },
         "crash": {
-          "n": 117,
-          "shown_wins": 97,
+          "n": 116,
+          "shown_wins": 96,
           "blocked_wins": 44,
-          "shown_rate": 82.9,
-          "blocked_rate": 37.6
+          "shown_rate": 82.8,
+          "blocked_rate": 37.9
         },
         "chase": {
-          "n": 48,
-          "shown_wins": 38,
-          "blocked_wins": 22,
-          "shown_rate": 79.2,
-          "blocked_rate": 45.8
+          "n": 44,
+          "shown_wins": 36,
+          "blocked_wins": 19,
+          "shown_rate": 81.8,
+          "blocked_rate": 43.2
         },
         "uptrend_chase": {
           "n": 19,
@@ -1400,10 +1427,10 @@
         },
         "rebuy-bleed": {
           "n": 1,
-          "shown_wins": 0,
-          "blocked_wins": 1,
-          "shown_rate": 0.0,
-          "blocked_rate": 100.0
+          "shown_wins": 1,
+          "blocked_wins": 0,
+          "shown_rate": 100.0,
+          "blocked_rate": 0.0
         },
         "exdiv": {
           "n": 1,
@@ -1415,14 +1442,14 @@
       }
     },
     "public_only": {
-      "a_count": 325,
-      "a_wins": 176,
-      "a_rate": 54.2,
-      "c_count": 553,
-      "c_wins": 377,
-      "c_rate": 68.2
+      "a_count": 329,
+      "a_wins": 167,
+      "a_rate": 50.8,
+      "c_count": 563,
+      "c_wins": 434,
+      "c_rate": 77.1
     },
-    "personal_samples_added": 4973,
-    "visible_personal_added": 4069
+    "personal_samples_added": 4939,
+    "visible_personal_added": 4050
   }
 }
