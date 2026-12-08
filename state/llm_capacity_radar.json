@@ -110,7 +110,6 @@
       "qwen3.5:9b"
     ],
     "openrouter": [
-      "baidu/ernie-5.5-flash-preview:free",
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
       "liquid/lfm-3-1.7b:free",
@@ -124,5 +123,5 @@
       "~recursive/flint-latest:free"
     ]
   },
-  "updated": "2026-12-07 10:10"
+  "updated": "2026-12-08 10:10"
 }
