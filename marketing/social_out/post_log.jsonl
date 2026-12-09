@@ -1159,3 +1159,4 @@
 {"ts": "2026-12-09T12:41:44.193489", "post": "newsr_20261209_2317", "results": {"threads": {"ok": true, "detail": "18166771177501965"}}}
 {"ts": "2026-12-09T13:04:35.258726", "post": "ai_342aec99d0d6", "results": {"threads": {"ok": true, "detail": {"posted": ["18109828417996640", "18131031499926388", "18446094811177068", "18135529408701480"], "root": "18109828417996640"}}}}
 {"ts": "2026-12-09T13:31:45.240794", "post": "newsr_20261209_aapl", "results": {"threads": {"ok": true, "detail": "18612061705064380"}}}
+{"ts": "2026-12-09T14:00:52.026053", "post": "win_2026-11-09_IONQ_wait", "results": {"instagram": {"ok": true, "skipped": false, "detail": "18125963170741434"}, "facebook": {"ok": true, "skipped": false, "detail": "1133333363197689_122153163153345835"}, "threads": {"ok": true, "skipped": false, "detail": "18106120586386865"}}}
