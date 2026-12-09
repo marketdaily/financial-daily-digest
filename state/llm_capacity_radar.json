@@ -113,6 +113,7 @@
       "google/gemma-4-26b-a4b-it:free",
       "google/gemma-4-31b-it:free",
       "liquid/lfm-3-1.7b:free",
+      "meta/muse-ember-1.1:free",
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "nvidia/nemotron-3.5-lightning:free",
@@ -123,5 +124,5 @@
       "~recursive/flint-latest:free"
     ]
   },
-  "updated": "2026-12-08 10:10"
+  "updated": "2026-12-09 10:10"
 }
