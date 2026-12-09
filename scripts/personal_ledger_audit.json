@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-08T08:32:09",
-  "n_total": 16145,
+  "generated_at": "2026-12-09T08:32:42",
+  "n_total": 16296,
   "rule": "v2",
   "a": {
-    "total": 4326,
+    "total": 4359,
     "hit_rate": {
-      "n": 4326,
-      "wins": 2469,
-      "rate_pct": 57.1,
+      "n": 4359,
+      "wins": 2479,
+      "rate_pct": 56.9,
       "ci95": [
-        55.6,
-        58.5
+        55.4,
+        58.3
       ],
       "baseline_pct": 50.0,
       "verdict": "real_edge",
       "daycluster_ci95": [
         52.1,
-        62.1
+        61.8
       ],
       "verdict_honest": "real_edge",
       "daycluster_degenerate": false,
       "naive_overstated_confidence": false,
-      "edge_pct": 7.1,
-      "n_needed_for_edge": 199,
-      "distinct_days": 140
+      "edge_pct": 6.9,
+      "n_needed_for_edge": 211,
+      "distinct_days": 141
     },
     "calibration": {
-      "n": 4326,
-      "brier": 0.2748,
+      "n": 4359,
+      "brier": 0.2746,
       "coin_flip_brier": 0.25,
       "worse_than_coin_flip": true,
       "bins": {
         "<=50": {
-          "n": 2383,
-          "wins": 1449,
-          "hit_pct": 60.8,
+          "n": 2403,
+          "wins": 1454,
+          "hit_pct": 60.5,
           "ci95": [
-            58.8,
-            62.7
+            58.5,
+            62.4
           ]
         },
         "51-60": {
-          "n": 1127,
-          "wins": 707,
-          "hit_pct": 62.7,
+          "n": 1140,
+          "wins": 712,
+          "hit_pct": 62.5,
           "ci95": [
-            59.9,
-            65.5
+            59.6,
+            65.2
           ]
         },
         "61-70": {
@@ -70,18 +70,18 @@
       },
       "inverted": true,
       "inversion_checkable": true,
-      "inversion_diff_pp": 27.1,
+      "inversion_diff_pp": 26.8,
       "inversion_diff_ci95_pp": [
-        22.1,
-        31.8
+        21.8,
+        31.5
       ],
       "inversion_pairs": [
         {
           "low_bin": "<=50",
           "high_bin": "61-70",
-          "diff_pp": 17.4,
+          "diff_pp": 17.1,
           "diff_ci95_pp": [
-            5.8,
+            5.4,
             28.2
           ],
           "daycluster_corrected": true
@@ -89,30 +89,30 @@
         {
           "low_bin": "<=50",
           "high_bin": ">70",
-          "diff_pp": 27.1,
+          "diff_pp": 26.8,
           "diff_ci95_pp": [
-            8.3,
-            42.5
+            8.6,
+            42.0
           ],
           "daycluster_corrected": true
         },
         {
           "low_bin": "51-60",
           "high_bin": "61-70",
-          "diff_pp": 19.3,
+          "diff_pp": 19.0,
           "diff_ci95_pp": [
-            8.3,
-            29.7
+            8.0,
+            30.4
           ],
           "daycluster_corrected": true
         },
         {
           "low_bin": "51-60",
           "high_bin": ">70",
-          "diff_pp": 29.0,
+          "diff_pp": 28.7,
           "diff_ci95_pp": [
-            9.0,
-            44.4
+            8.8,
+            44.1
           ],
           "daycluster_corrected": true
         }
@@ -120,10 +120,10 @@
       "inversion_worst_pair": {
         "low_bin": "51-60",
         "high_bin": ">70",
-        "diff_pp": 29.0,
+        "diff_pp": 28.7,
         "diff_ci95_pp": [
-          9.0,
-          44.4
+          8.8,
+          44.1
         ],
         "daycluster_corrected": true
       },
@@ -164,56 +164,56 @@
         "distinct_days": 66
       },
       "up": {
-        "n": 1782,
-        "wins": 925,
-        "rate_pct": 51.9,
+        "n": 1815,
+        "wins": 935,
+        "rate_pct": 51.5,
         "ci95": [
-          49.6,
-          54.2
+          49.2,
+          53.8
         ],
         "baseline_pct": 50.0,
         "verdict": "inconclusive",
         "daycluster_ci95": [
-          43.6,
-          60.9
+          43.5,
+          60.4
         ],
         "verdict_honest": "inconclusive",
         "daycluster_degenerate": false,
         "naive_overstated_confidence": false,
-        "edge_pct": 1.9,
-        "n_needed_for_edge": 2746,
-        "distinct_days": 51
+        "edge_pct": 1.5,
+        "n_needed_for_edge": 4356,
+        "distinct_days": 52
       }
     },
     "by_group": {
       "tw": {
-        "n": 2363,
-        "wins": 1391,
-        "rate_pct": 58.9,
+        "n": 2381,
+        "wins": 1395,
+        "rate_pct": 58.6,
         "ci95": [
-          56.9,
-          60.8
+          56.6,
+          60.6
         ],
         "baseline_pct": 50.0,
         "verdict": "real_edge",
         "daycluster_ci95": [
-          53.3,
-          64.5
+          53.0,
+          64.2
         ],
         "verdict_honest": "real_edge",
         "daycluster_degenerate": false,
         "naive_overstated_confidence": false,
-        "edge_pct": 8.9,
-        "n_needed_for_edge": 127,
-        "distinct_days": 139
+        "edge_pct": 8.6,
+        "n_needed_for_edge": 135,
+        "distinct_days": 140
       },
       "us": {
-        "n": 1963,
-        "wins": 1078,
-        "rate_pct": 54.9,
+        "n": 1978,
+        "wins": 1084,
+        "rate_pct": 54.8,
         "ci95": [
-          52.7,
-          57.1
+          52.6,
+          57.0
         ],
         "baseline_pct": 50.0,
         "verdict": "real_edge",
@@ -224,63 +224,63 @@
         "verdict_honest": "inconclusive",
         "daycluster_degenerate": false,
         "naive_overstated_confidence": true,
-        "edge_pct": 4.9,
-        "n_needed_for_edge": 413,
-        "distinct_days": 131
+        "edge_pct": 4.8,
+        "n_needed_for_edge": 433,
+        "distinct_days": 132
       }
     },
     "verdict": [
-      "✅ 方向有真 edge:57.1%（day-cluster CI [52.1, 62.1] 整段 > 50.0%，n=4326）",
-      "⚠️ 樣本相關:4326 筆只來自 140 個獨立日 — 有效 N 遠小於筆數，CI 其實更寬",
-      "🔴 信心反向:低信心箱 51-60 命中比高信心箱 >70 高 29.0pp（差值 95% CI [9.0, 44.4] 全正,已 Bonferroni 校正;診斷性旗標,每晚重算;Brier 0.2748）— 越有信心越不準,信心數字指錯方向，該移除或重新校準",
+      "✅ 方向有真 edge:56.9%（day-cluster CI [52.1, 61.8] 整段 > 50.0%，n=4359）",
+      "⚠️ 樣本相關:4359 筆只來自 141 個獨立日 — 有效 N 遠小於筆數，CI 其實更寬",
+      "🔴 信心反向:低信心箱 51-60 命中比高信心箱 >70 高 28.7pp（差值 95% CI [8.8, 44.1] 全正,已 Bonferroni 校正;診斷性旗標,每晚重算;Brier 0.2746）— 越有信心越不準,信心數字指錯方向，該移除或重新校準",
       "🔴 負期望值:每筆平均 -2.257%（勝率高也可能賠）— profit factor 0.53，盈213/虧499"
     ]
   },
   "c": {
-    "total": 9371,
+    "total": 9463,
     "hit_rate": {
-      "n": 9371,
-      "wins": 5977,
-      "rate_pct": 63.8,
+      "n": 9463,
+      "wins": 6062,
+      "rate_pct": 64.1,
       "ci95": [
-        62.8,
-        64.7
+        63.1,
+        65.0
       ],
       "baseline_pct": 50.0,
       "verdict": "real_edge",
       "daycluster_ci95": [
-        58.6,
-        68.6
+        59.1,
+        68.9
       ],
       "verdict_honest": "real_edge",
       "daycluster_degenerate": false,
       "naive_overstated_confidence": false,
-      "edge_pct": 13.8,
-      "n_needed_for_edge": 52,
-      "distinct_days": 140
+      "edge_pct": 14.1,
+      "n_needed_for_edge": 50,
+      "distinct_days": 141
     },
     "calibration": {
-      "n": 9369,
+      "n": 9461,
       "brier": 0.2585,
       "coin_flip_brier": 0.25,
       "worse_than_coin_flip": true,
       "bins": {
         "<=50": {
-          "n": 6563,
-          "wins": 4237,
-          "hit_pct": 64.6,
+          "n": 6624,
+          "wins": 4293,
+          "hit_pct": 64.8,
           "ci95": [
-            63.4,
-            65.7
+            63.7,
+            66.0
           ]
         },
         "51-60": {
-          "n": 2508,
-          "wins": 1542,
-          "hit_pct": 61.5,
+          "n": 2539,
+          "wins": 1571,
+          "hit_pct": 61.9,
           "ci95": [
-            59.6,
-            63.4
+            60.0,
+            63.7
           ]
         },
         "61-70": {
@@ -304,10 +304,10 @@
       },
       "inverted": true,
       "inversion_checkable": true,
-      "inversion_diff_pp": 10.1,
+      "inversion_diff_pp": 10.3,
       "inversion_diff_ci95_pp": [
-        1.1,
-        19.4
+        1.3,
+        19.6
       ],
       "inversion_pairs": [
         {
@@ -357,86 +357,86 @@
         "distinct_days": 66
       },
       "up": {
-        "n": 3219,
-        "wins": 2231,
-        "rate_pct": 69.3,
+        "n": 3311,
+        "wins": 2316,
+        "rate_pct": 69.9,
         "ci95": [
-          67.7,
-          70.9
+          68.4,
+          71.5
         ],
         "baseline_pct": 50.0,
         "verdict": "real_edge",
         "daycluster_ci95": [
-          62.3,
-          76.4
+          63.1,
+          77.0
         ],
         "verdict_honest": "real_edge",
         "daycluster_degenerate": false,
         "naive_overstated_confidence": false,
-        "edge_pct": 19.3,
-        "n_needed_for_edge": 26,
-        "distinct_days": 51
+        "edge_pct": 19.9,
+        "n_needed_for_edge": 25,
+        "distinct_days": 52
       }
     },
     "by_group": {
       "tw": {
-        "n": 4688,
-        "wins": 2915,
-        "rate_pct": 62.2,
+        "n": 4744,
+        "wins": 2967,
+        "rate_pct": 62.5,
         "ci95": [
-          60.8,
-          63.6
+          61.2,
+          63.9
         ],
         "baseline_pct": 50.0,
         "verdict": "real_edge",
         "daycluster_ci95": [
-          56.1,
-          68.1
+          56.8,
+          68.4
         ],
         "verdict_honest": "real_edge",
         "daycluster_degenerate": false,
         "naive_overstated_confidence": false,
-        "edge_pct": 12.2,
-        "n_needed_for_edge": 67,
-        "distinct_days": 140
+        "edge_pct": 12.5,
+        "n_needed_for_edge": 63,
+        "distinct_days": 141
       },
       "us": {
-        "n": 4683,
-        "wins": 3062,
-        "rate_pct": 65.4,
+        "n": 4719,
+        "wins": 3095,
+        "rate_pct": 65.6,
         "ci95": [
-          64.0,
-          66.7
+          64.2,
+          66.9
         ],
         "baseline_pct": 50.0,
         "verdict": "real_edge",
         "daycluster_ci95": [
-          60.5,
-          70.0
+          60.7,
+          69.9
         ],
         "verdict_honest": "real_edge",
         "daycluster_degenerate": false,
         "naive_overstated_confidence": false,
-        "edge_pct": 15.4,
-        "n_needed_for_edge": 42,
-        "distinct_days": 133
+        "edge_pct": 15.6,
+        "n_needed_for_edge": 41,
+        "distinct_days": 134
       }
     },
     "verdict": [
-      "✅ 方向有真 edge:63.8%（day-cluster CI [58.6, 68.6] 整段 > 50.0%，n=9371）",
-      "⚠️ 樣本相關:9371 筆只來自 140 個獨立日 — 有效 N 遠小於筆數，CI 其實更寬",
+      "✅ 方向有真 edge:64.1%（day-cluster CI [59.1, 68.9] 整段 > 50.0%，n=9463）",
+      "⚠️ 樣本相關:9463 筆只來自 141 個獨立日 — 有效 N 遠小於筆數，CI 其實更寬",
       "🔴 信心反向:低信心箱 61-70 命中比高信心箱 >70 高 18.1pp（差值 95% CI [0.8, 38.5] 全正,已 Bonferroni 校正;診斷性旗標,每晚重算;Brier 0.2585）— 越有信心越不準,信心數字指錯方向，該移除或重新校準"
     ]
   },
   "baseline": {
     "note": "零技能基線=同宇宙全部可結算(ticker,date)無腦全標同類的命中率(5d);wait/hold 勝利條件不對稱,50% 不是正確虛無假設",
     "all_with_chg": {
-      "n_pairs": 12978,
+      "n_pairs": 13098,
       "n_pairs_missing_chg": 0,
-      "buy": 45.8,
-      "hold": 62.3,
-      "sell": 53.7,
-      "wait": 65.4,
+      "buy": 45.5,
+      "hold": 62.0,
+      "sell": 53.9,
+      "wait": 65.7,
       "by_regime": {
         "down": {
           "n_pairs": 6277,
@@ -446,22 +446,22 @@
           "wait": 62.6
         },
         "up": {
-          "n_pairs": 4689,
-          "buy": 39.9,
-          "hold": 57.6,
-          "sell": 59.5,
-          "wait": 70.1
+          "n_pairs": 4809,
+          "buy": 39.2,
+          "hold": 56.7,
+          "sell": 60.2,
+          "wait": 70.6
         }
       }
     },
     "era": {
-      "n_pairs": 12375,
+      "n_pairs": 12495,
       "n_pairs_missing_chg": 0,
       "since": "2026-06-12",
-      "buy": 45.9,
-      "hold": 62.7,
-      "sell": 53.5,
-      "wait": 65.4,
+      "buy": 45.6,
+      "hold": 62.3,
+      "sell": 53.8,
+      "wait": 65.6,
       "by_regime": {
         "down": {
           "n_pairs": 5918,
@@ -471,18 +471,18 @@
           "wait": 63.3
         },
         "up": {
-          "n_pairs": 4445,
-          "buy": 41.2,
-          "hold": 59.5,
-          "sell": 58.2,
-          "wait": 69.0
+          "n_pairs": 4565,
+          "buy": 40.5,
+          "hold": 58.5,
+          "sell": 58.9,
+          "wait": 69.6
         }
       }
     }
   },
   "label_freshness": {
-    "n_judged": 16145,
-    "n_rule_current": 16145,
+    "n_judged": 16296,
+    "n_rule_current": 16296,
     "n_rule_legacy_unstamped": 0,
     "n_missing_chg": 0
   }
