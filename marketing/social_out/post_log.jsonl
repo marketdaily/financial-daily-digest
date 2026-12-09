@@ -1162,3 +1162,4 @@
 {"ts": "2026-12-09T14:00:52.026053", "post": "win_2026-11-09_IONQ_wait", "results": {"instagram": {"ok": true, "skipped": false, "detail": "18125963170741434"}, "facebook": {"ok": true, "skipped": false, "detail": "1133333363197689_122153163153345835"}, "threads": {"ok": true, "skipped": false, "detail": "18106120586386865"}}}
 {"ts": "2026-12-09T15:41:37.309882", "post": "newsr_20261209_macro_7ae5a1", "results": {"threads": {"ok": true, "detail": "17897309244617342"}}}
 {"ts": "2026-12-09T16:31:30.399706", "post": "newsr_20261209_ai_8a844d", "results": {"threads": {"ok": true, "detail": "18102269915648842"}}}
+{"ts": "2026-12-09T19:04:18.177091", "post": "ai_6a1a50f2d4c2", "results": {"threads": {"ok": true, "detail": {"posted": ["17919592638507824", "18004181742032125", "17962842420271002", "18073884104790366"], "root": "17919592638507824"}}}}
