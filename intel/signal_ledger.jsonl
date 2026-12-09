@@ -1950,3 +1950,9 @@
 {"date": "2026-12-08", "code": "5251", "source": "leadflow", "level": "yellow", "signal": "天鉞電(5251) 無消息近漲停+9.7%(量能1.8×,5日+8.5%),疑資訊先行資金", "price_at_signal": null}
 {"date": "2026-12-08", "code": "6263", "source": "leadflow", "level": "red", "signal": "普萊德(6263) 無消息近漲停+9.6%(量能11.0×,5日+12.5%),疑資訊先行資金|外資+投信近3日僅+37張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-12-08", "code": "4162", "source": "leadflow", "level": "red", "signal": "智擎(4162) 無消息近漲停+8.6%(量能3.0×,5日+6.5%),疑資訊先行資金|外資+投信近3日僅+140張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-09", "code": "3147", "source": "institutional", "level": "red", "signal": "大綜(3147):外資連 5 日賣超(5日淨賣 -549 張)", "price_at_signal": null}
+{"date": "2026-12-09", "code": "6166", "source": "margin", "level": "yellow", "signal": "凌華(6166):融資5日暴增16.3%(散戶追高過熱)", "price_at_signal": null}
+{"date": "2026-12-09", "code": "5353", "source": "leadflow", "level": "red", "signal": "台林(5353) 無消息近漲停+9.9%(量能6.2×,5日+9.9%),疑資訊先行資金|外資+投信近3日僅+12張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-09", "code": "8477", "source": "leadflow", "level": "red", "signal": "創業家(8477) 無消息近漲停+9.6%(量能4.6×,5日+8.2%),疑資訊先行資金|外資+投信近3日僅-2張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-09", "code": "3115", "source": "leadflow", "level": "red", "signal": "富榮綱(3115) 無消息近漲停+9.5%(量能5.3×,5日+11.6%),疑資訊先行資金|外資+投信近3日僅+4張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-09", "code": "3632", "source": "leadflow", "level": "red", "signal": "研勤(3632) 無消息近漲停+9.3%(連2根,5日+29.0%),疑資訊先行資金|外資+投信近3日僅+0張,法人未同步=隱形買盤", "price_at_signal": null}
