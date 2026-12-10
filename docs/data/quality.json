@@ -4,7 +4,7 @@
   "subscribers": 51,
   "digest_clean_days_7d": "5/7",
   "fallback_7d": 0,
-  "social_posts_7d": 92
+  "social_posts_7d": 93
  },
  "digest": {
   "audit": {
@@ -163,5 +163,5 @@
   "guard_alert_tw": true,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-10T03:08:01Z"
+ "generated_utc": "2026-12-10T04:08:00Z"
 }
