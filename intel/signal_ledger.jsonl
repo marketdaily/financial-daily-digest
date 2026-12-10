@@ -1956,3 +1956,19 @@
 {"date": "2026-12-09", "code": "8477", "source": "leadflow", "level": "red", "signal": "創業家(8477) 無消息近漲停+9.6%(量能4.6×,5日+8.2%),疑資訊先行資金|外資+投信近3日僅-2張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-12-09", "code": "3115", "source": "leadflow", "level": "red", "signal": "富榮綱(3115) 無消息近漲停+9.5%(量能5.3×,5日+11.6%),疑資訊先行資金|外資+投信近3日僅+4張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-12-09", "code": "3632", "source": "leadflow", "level": "red", "signal": "研勤(3632) 無消息近漲停+9.3%(連2根,5日+29.0%),疑資訊先行資金|外資+投信近3日僅+0張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-10", "code": "2762", "source": "mops_news", "level": "red", "signal": "世界健身-KY(2762) 重訊[2026-12-09]:2023年現金增資股票發行計畫變更", "price_at_signal": null}
+{"date": "2026-12-10", "code": "3090", "source": "mops_news", "level": "red", "signal": "日電貿(3090) 重訊[2026-12-09]:代子公司力禾科技股份有限公司公告順延115年現金增資發行 新股相關作業時程。", "price_at_signal": null}
+{"date": "2026-12-10", "code": "4912", "source": "mops_news", "level": "yellow", "signal": "聯德控股-KY(4912) 重訊[2026-12-09]:公告本公司公司治理主管異動", "price_at_signal": null}
+{"date": "2026-12-10", "code": "6184", "source": "institutional", "level": "yellow", "signal": "大豐電(6184):法人 20 日淨買超 +243 張(未成連續型態)", "price_at_signal": null}
+{"date": "2026-12-10", "code": "6486", "source": "institutional", "level": "red", "signal": "互動(6486):外資連 5 日買超(5日淨買 +44 張)", "price_at_signal": null}
+{"date": "2026-12-10", "code": "6870", "source": "institutional", "level": "red", "signal": "騰雲(6870):外資連 5 日賣超(5日淨賣 -102 張)", "price_at_signal": null}
+{"date": "2026-12-10", "code": "MSFT", "source": "us_congress", "level": "red", "signal": "🏛️ MSFT 國會群聚買進:30天內 2 位議員申報買進(John J Mr McGuire、Michael Rulli)", "price_at_signal": null}
+{"date": "2026-12-10", "code": "2374", "source": "tw_rank", "level": "red", "signal": "佳能(2374) 量能竄榜:今日量榜第20(近10日未進過top50,+10.0%,29,067張)", "price_at_signal": null}
+{"date": "2026-12-10", "code": "2374", "source": "leadflow", "level": "red", "signal": "佳能(2374) 無消息近漲停+10.0%(連2根,5日+16.1%),疑資訊先行資金|外資+投信近3日僅-1122張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-10", "code": "5536", "source": "leadflow", "level": "yellow", "signal": "聖暉*(5536) 無消息近漲停+10.0%(量能2.0×,5日+2.7%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-12-10", "code": "3379", "source": "leadflow", "level": "yellow", "signal": "彬台(3379) 無消息近漲停+9.9%(量能1.8×,5日+9.9%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-12-10", "code": "3289", "source": "leadflow", "level": "yellow", "signal": "宜特(3289) 無消息近漲停+9.9%(量能1.7×,5日+0.0%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-12-10", "code": "1294", "source": "leadflow", "level": "red", "signal": "漢田生技(1294) 無消息近漲停+9.9%(量能12.0×,5日+10.0%),疑資訊先行資金|外資+投信近3日僅-4張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-10", "code": "4745", "source": "leadflow", "level": "yellow", "signal": "合富-KY(4745) 無消息近漲停+9.8%(量能1.6×,5日+11.2%),疑資訊先行資金", "price_at_signal": null}
+{"date": "2026-12-10", "code": "4168", "source": "leadflow", "level": "red", "signal": "醣聯(4168) 無消息近漲停+9.8%(量能3.7×,5日+11.7%),疑資訊先行資金|外資+投信近3日僅-27張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-10", "code": "7777", "source": "leadflow", "level": "red", "signal": "能率亞洲(7777) 無消息近漲停+9.8%(量能3.4×,5日+5.9%),疑資訊先行資金|外資+投信近3日僅+174張,法人未同步=隱形買盤", "price_at_signal": null}

@@ -1,287 +1,287 @@
 {
- "updated": "2026-12-09",
- "n_rows": 1760,
+ "updated": "2026-12-10",
+ "n_rows": 1764,
  "n_interim": 421,
  "n_final": 81,
  "details": [
   {
    "bond": "81552",
    "date": "2026-08-07",
-   "age_d": 124,
-   "p_interim": 0.332,
+   "age_d": 125,
+   "p_interim": 0.333,
    "touched": false
   },
   {
    "bond": "81553",
    "date": "2026-08-07",
-   "age_d": 124,
-   "p_interim": 0.402,
+   "age_d": 125,
+   "p_interim": 0.403,
    "touched": false
   },
   {
    "bond": "84381",
    "date": "2026-08-07",
-   "age_d": 124,
-   "p_interim": 0.23,
+   "age_d": 125,
+   "p_interim": 0.232,
    "touched": false
   },
   {
    "bond": "89365",
    "date": "2026-08-07",
-   "age_d": 124,
-   "p_interim": 0.268,
+   "age_d": 125,
+   "p_interim": 0.27,
    "touched": false
   },
   {
    "bond": "82993",
    "date": "2026-08-07",
+   "age_d": 125,
+   "p_interim": 0.193,
+   "touched": false
+  },
+  {
+   "bond": "23031",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.288,
+   "touched": false
+  },
+  {
+   "bond": "30811",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.853,
+   "touched": true
+  },
+  {
+   "bond": "30812",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.757,
+   "touched": true
+  },
+  {
+   "bond": "31414",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 1.0,
+   "touched": true
+  },
+  {
+   "bond": "32191",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.756,
+   "touched": true
+  },
+  {
+   "bond": "35122",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.161,
+   "touched": false
+  },
+  {
+   "bond": "47642",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.196,
+   "touched": false
+  },
+  {
+   "bond": "49675",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.77,
+   "touched": false
+  },
+  {
+   "bond": "55362",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.244,
+   "touched": false
+  },
+  {
+   "bond": "55363",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.379,
+   "touched": false
+  },
+  {
+   "bond": "65702",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.732,
+   "touched": false
+  },
+  {
+   "bond": "66831",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.543,
+   "touched": true
+  },
+  {
+   "bond": "69032",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.285,
+   "touched": false
+  },
+  {
+   "bond": "81552",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.33,
+   "touched": false
+  },
+  {
+   "bond": "81553",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.401,
+   "touched": false
+  },
+  {
+   "bond": "84381",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.227,
+   "touched": false
+  },
+  {
+   "bond": "89365",
+   "date": "2026-08-08",
+   "age_d": 124,
+   "p_interim": 0.264,
+   "touched": false
+  },
+  {
+   "bond": "82993",
+   "date": "2026-08-08",
    "age_d": 124,
    "p_interim": 0.192,
    "touched": false
   },
   {
    "bond": "23031",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.286,
    "touched": false
   },
   {
    "bond": "30811",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.852,
    "touched": true
   },
   {
    "bond": "30812",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.756,
    "touched": true
   },
   {
    "bond": "31414",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 1.0,
    "touched": true
   },
   {
    "bond": "32191",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.755,
    "touched": true
   },
   {
    "bond": "35122",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.159,
    "touched": false
   },
   {
    "bond": "47642",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.195,
    "touched": false
   },
   {
    "bond": "49675",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.769,
    "touched": false
   },
   {
    "bond": "55362",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.242,
    "touched": false
   },
   {
    "bond": "55363",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.377,
    "touched": false
   },
   {
    "bond": "65702",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.731,
    "touched": false
   },
   {
    "bond": "66831",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.541,
    "touched": true
   },
   {
    "bond": "69032",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.284,
    "touched": false
   },
   {
    "bond": "81552",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.329,
    "touched": false
   },
   {
    "bond": "81553",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.399,
    "touched": false
   },
   {
    "bond": "84381",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.225,
    "touched": false
   },
   {
    "bond": "89365",
-   "date": "2026-08-08",
+   "date": "2026-08-09",
    "age_d": 123,
    "p_interim": 0.262,
-   "touched": false
-  },
-  {
-   "bond": "82993",
-   "date": "2026-08-08",
-   "age_d": 123,
-   "p_interim": 0.191,
-   "touched": false
-  },
-  {
-   "bond": "23031",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.284,
-   "touched": false
-  },
-  {
-   "bond": "30811",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.852,
-   "touched": true
-  },
-  {
-   "bond": "30812",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.755,
-   "touched": true
-  },
-  {
-   "bond": "31414",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 1.0,
-   "touched": true
-  },
-  {
-   "bond": "32191",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.755,
-   "touched": true
-  },
-  {
-   "bond": "35122",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.158,
-   "touched": false
-  },
-  {
-   "bond": "47642",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.193,
-   "touched": false
-  },
-  {
-   "bond": "49675",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.768,
-   "touched": false
-  },
-  {
-   "bond": "55362",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.24,
-   "touched": false
-  },
-  {
-   "bond": "55363",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.375,
-   "touched": false
-  },
-  {
-   "bond": "65702",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.73,
-   "touched": false
-  },
-  {
-   "bond": "66831",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.54,
-   "touched": true
-  },
-  {
-   "bond": "69032",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.282,
-   "touched": false
-  },
-  {
-   "bond": "81552",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.327,
-   "touched": false
-  },
-  {
-   "bond": "81553",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.397,
-   "touched": false
-  },
-  {
-   "bond": "84381",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.223,
-   "touched": false
-  },
-  {
-   "bond": "89365",
-   "date": "2026-08-09",
-   "age_d": 122,
-   "p_interim": 0.26,
    "touched": false
   }
  ],
@@ -384,9 +384,9 @@
   },
   "caveat": "universe=現存發行公司(倖存者偏差);判定閘門一律用 band_lo(最差年份);live 帳本 predictions.jsonl 持續對答案;G1_brier.oos_brier_cal 是「假設全列都拿到校準」的理想值,實際部署有 oos_frac_out_of_domain 比例落回未校準 raw(見 cb_ledger.py),誠實部署量測見 oos_brier_cal_deployment_realistic"
  },
- "brier_interim": 0.1381,
+ "brier_interim": 0.1387,
  "coin_flip_brier": 0.25,
- "avg_pred_interim": 0.3824,
+ "avg_pred_interim": 0.3837,
  "realized_interim": 0.1924,
  "shrink": 0.6,
  "note": "樣本 2 筆 <20,校準閘門未開(小樣本校準=雜訊)",
