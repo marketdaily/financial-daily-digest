@@ -1,22 +1,13 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "kpi": {
   "subscribers": 52,
   "digest_clean_days_7d": "4/7",
   "fallback_7d": 0,
-  "social_posts_7d": 83
+  "social_posts_7d": 82
  },
  "digest": {
-  "audit": {
-   "date": "2026-12-12",
-   "total_subscribers": 52,
-   "audit_failed": 1,
-   "fallback": 0,
-   "personalization_failed": 0,
-   "per_check": {
-    "verdict_monoculture": 1
-   }
-  },
+  "audit": null,
   "trend": [
    {
     "date": "2026-12-05",
@@ -148,7 +139,7 @@
   "disabled": false
  },
  "postcheck": {
-  "tw": 0,
+  "tw": null,
   "us": null
  },
  "sitescan": {
@@ -160,8 +151,8 @@
  "flags": {
   "hb_miss_tw": false,
   "hb_miss_us": false,
-  "guard_alert_tw": true,
+  "guard_alert_tw": false,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-12T00:38:01Z"
+ "generated_utc": "2026-12-12T16:08:02Z"
 }
