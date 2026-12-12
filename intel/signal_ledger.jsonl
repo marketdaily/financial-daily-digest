@@ -1972,3 +1972,14 @@
 {"date": "2026-12-10", "code": "4745", "source": "leadflow", "level": "yellow", "signal": "合富-KY(4745) 無消息近漲停+9.8%(量能1.6×,5日+11.2%),疑資訊先行資金", "price_at_signal": null}
 {"date": "2026-12-10", "code": "4168", "source": "leadflow", "level": "red", "signal": "醣聯(4168) 無消息近漲停+9.8%(量能3.7×,5日+11.7%),疑資訊先行資金|外資+投信近3日僅-27張,法人未同步=隱形買盤", "price_at_signal": null}
 {"date": "2026-12-10", "code": "7777", "source": "leadflow", "level": "red", "signal": "能率亞洲(7777) 無消息近漲停+9.8%(量能3.4×,5日+5.9%),疑資訊先行資金|外資+投信近3日僅+174張,法人未同步=隱形買盤", "price_at_signal": null}
+{"date": "2026-12-12", "code": "4540", "source": "revenue", "level": "yellow", "signal": "全球傳動(4540):2026/11 營收公告、YoY +18.4%、MoM -1.2%", "price_at_signal": null}
+{"date": "2026-12-12", "code": "6184", "source": "institutional", "level": "red", "signal": "大豐電(6184):外資連 5 日賣超(5日淨賣 -60 張)", "price_at_signal": null}
+{"date": "2026-12-12", "code": "6486", "source": "margin", "level": "red", "signal": "互動(6486):融資5日驟減-20.5%(疑似斷頭/停損潮,股價走勢待確認)", "price_at_signal": null}
+{"date": "2026-12-12", "code": "7610", "source": "mops_news", "level": "red", "signal": "聯友金屬-創(7610) 重訊[2026-12-11]:公告本公司簽訂發行國內第二次無擔保轉換公司債 之存儲專戶及代收價款專戶", "price_at_signal": null}
+{"date": "2026-12-12", "code": "7744", "source": "institutional", "level": "red", "signal": "崴寶(7744):外資連 5 日買超(5日淨買 +32 張)", "price_at_signal": null}
+{"date": "2026-12-12", "code": "7744", "source": "holders", "level": "yellow", "signal": "崴寶(7744):千張大戶持股比週增0.81個百分點(溫和加碼)", "price_at_signal": null}
+{"date": "2026-12-12", "code": "4912", "source": "revenue", "level": "red", "signal": "聯德控股-KY(4912):2026/11 營收公告、YoY +25.2%(強勁)、MoM +25.4%", "price_at_signal": null}
+{"date": "2026-12-12", "code": "6534", "source": "holders", "level": "yellow", "signal": "正瀚-創(6534):千張大戶持股比週增0.51個百分點(溫和加碼)", "price_at_signal": null}
+{"date": "2026-12-12", "code": "8467", "source": "revenue", "level": "yellow", "signal": "波力-KY(8467):2026/11 營收公告、YoY +3.4%、MoM +6.0%、⚠️ 當月與累計 YoY 方向相反=可能轉折", "price_at_signal": null}
+{"date": "2026-12-12", "code": "JPM", "source": "us_congress", "level": "yellow", "signal": "🏛️ JPM 國會議員買進:David J. Taylor(House) 2026-12-10 揭露", "price_at_signal": null}
+{"date": "2026-12-12", "code": "2359", "source": "tw_rank", "level": "red", "signal": "所羅門(2359) 量能竄榜:今日量榜第14(近10日未進過top50,+2.0%,44,763張)", "price_at_signal": null}
