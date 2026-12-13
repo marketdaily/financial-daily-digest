@@ -1,10 +1,10 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "kpi": {
   "subscribers": 52,
   "digest_clean_days_7d": "4/7",
   "fallback_7d": 0,
-  "social_posts_7d": 91
+  "social_posts_7d": 79
  },
  "digest": {
   "audit": null,
@@ -154,5 +154,5 @@
   "guard_alert_tw": false,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-13T14:38:01Z"
+ "generated_utc": "2026-12-13T16:08:01Z"
 }
