@@ -6,7 +6,7 @@
   <atom:link href="https://marketdaily.ai/feed.xml" rel="self" type="application/rss+xml"/>
   <description>MarketDaily 個股深度分析 — 美股、台股長尾主題,每週更新。</description>
   <language>zh-tw</language>
-  <lastBuildDate>Mon, 07 Dec 2026 16:30:55 +0800</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 16:30:35 +0800</lastBuildDate>
   <ttl>720</ttl>
   <generator>MarketDaily blog_feed.py</generator>
   <image>
@@ -14,6 +14,26 @@
     <title>MarketDaily 個股分析</title>
     <link>https://marketdaily.ai/blog/</link>
   </image>
+  <item>
+    <title>台達電(2308) 法說會重點解讀：2026年第三季財報與營運表現解析</title>
+    <link>https://marketdaily.ai/blog/2308-event-20261209?utm_source=rss&amp;utm_medium=feed&amp;utm_content=2308-event-20261209</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/2308-event-20261209</guid>
+    <pubDate>Mon, 14 Dec 2026 16:30:35 +0800</pubDate>
+    <description>對於關注台股權值股與科技供應鏈的投資人來說，台達電(2308)一向是風向球之一。在 2026-12-09 的法說會中，公司向法人投資者詳細說明了 115 年第 3 季之財務報告相關資訊。</description>
+    <category>2308</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/2308-event-20261209.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/2308-event-20261209.png" medium="image"/>
+  </item>
+  <item>
+    <title>Meta (META) 供應鏈全景：上下游廠商解析</title>
+    <link>https://marketdaily.ai/blog/meta-供應鏈全景-上下游廠商解析-202612?utm_source=rss&amp;utm_medium=feed&amp;utm_content=meta-供應鏈全景-上下游廠商解析-202612</link>
+    <guid isPermaLink="true">https://marketdaily.ai/blog/meta-供應鏈全景-上下游廠商解析-202612</guid>
+    <pubDate>Mon, 14 Dec 2026 16:30:27 +0800</pubDate>
+    <description>在當今全球科技浪潮中，社群媒體與人工智慧（AI）的結合正推動著前所未有的變革。以旗下擁有 Facebook、Instagram 與 WhatsApp 等重量級應品的 Meta（META）為例，其商業模式高度依賴數位廣告營收，廣告佔其整體業務高達 98%。</description>
+    <category>META</category>
+    <media:thumbnail url="https://marketdaily.ai/blog/og/meta-供應鏈全景-上下游廠商解析-202612.png"/>
+    <media:content url="https://marketdaily.ai/blog/og/meta-供應鏈全景-上下游廠商解析-202612.png" medium="image"/>
+  </item>
   <item>
     <title>蘋果 AAPL 配息政策解析：2026 年存股族該如何評估這檔科技巨頭？</title>
     <link>https://marketdaily.ai/blog/aapl-配息政策解析-202612?utm_source=rss&amp;utm_medium=feed&amp;utm_content=aapl-配息政策解析-202612</link>
