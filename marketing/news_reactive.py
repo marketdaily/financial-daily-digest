@@ -24,6 +24,7 @@ import datetime
 import hashlib
 import json
 import re
+import os
 import subprocess
 import sys
 import time
@@ -564,6 +565,13 @@ pass=true ONLY if all 8 checks pass.
 # 明確指定模型鏈(2026-07-30 Delvin 親令「這種都用 opus 就好」):不吃 CLI 預設(=Fable 5,
 # 週額度見底就整條線失敗刷屏),第一順位固定 opus,後面兩個只是保命降級。
 CLAUDE_MODEL_CHAIN = ["opus", "sonnet", "haiku"]
+# 2026-12-14 老闆令(背景燒額度):撰稿走 sonnet,把關者(獨立驗證者)仍走 opus 不降級。
+DRAFT_MODEL_CHAIN = ["sonnet", "haiku"]
+# 額度用光後冷卻:不再每個 tick 白打三個模型,等冷卻過了才再試。
+QUOTA_COOLDOWN_S = 3600
+QUOTA_COOLDOWN_FILE = Path(os.environ.get(
+    "MD_CLAUDE_QUOTA_COOLDOWN_FILE",
+    str(Path.home() / ".marketdaily-fallback" / "state" / "claude_quota_cooldown")))
 _QUOTA_RE = re.compile(r"reached your .{0,40}limit|usage-credits|usage limit|rate.?limit", re.I)
 
 
@@ -618,11 +626,23 @@ def _claude_once(prompt, timeout_s, model=None):
     return json.loads(body[start:end + 1])
 
 
-def call_claude(prompt, timeout_s, transient_tries=3, backoff_s=20):
-    """opus 額度滿才依序降級;全滿才拋 ClaudeQuotaExhausted(單一則告警)。
-    上游 529/5xx/逾時則原地退避重試 —— 那不是額度問題,換模型解不掉。"""
+def _quota_cooldown_left():
+    try:
+        return QUOTA_COOLDOWN_S - (time.time() - QUOTA_COOLDOWN_FILE.stat().st_mtime)
+    except OSError:
+        return 0
+
+
+def call_claude(prompt, timeout_s, transient_tries=3, backoff_s=20, chain=None):
+    """依 chain(預設 opus→sonnet→haiku)額度滿才依序降級;全滿才拋 ClaudeQuotaExhausted。
+    上游 529/5xx/逾時則原地退避重試 —— 那不是額度問題,換模型解不掉。
+    全部模型都因額度失敗 ⇒ 寫冷卻檔,冷卻期內直接拋錯不打 API。"""
+    left = _quota_cooldown_left()
+    if left > 0:
+        raise ClaudeQuotaExhausted(f"額度冷卻中,剩 {int(left // 60)} 分鐘,本輪不呼叫 claude")
     errs = []
-    for model in CLAUDE_MODEL_CHAIN:
+    quota_only = True
+    for model in (chain or CLAUDE_MODEL_CHAIN):
         for attempt in range(1, transient_tries + 1):
             try:
                 return _claude_once(prompt, timeout_s, model)
@@ -632,12 +652,19 @@ def call_claude(prompt, timeout_s, transient_tries=3, backoff_s=20):
                 break
             except ClaudeTransient as e:
                 errs.append(str(e))
+                quota_only = False
                 if attempt == transient_tries:
                     print(f"  ⚠ {model} 連續 {transient_tries} 次上游暫時性故障,降級下一個模型")
                     break
                 wait = backoff_s * attempt
                 print(f"  ⚠ 上游暫時性故障({model},第 {attempt} 次),{wait}s 後重試")
                 time.sleep(wait)
+    if quota_only:
+        try:
+            QUOTA_COOLDOWN_FILE.parent.mkdir(parents=True, exist_ok=True)
+            QUOTA_COOLDOWN_FILE.touch()
+        except OSError:
+            pass
     raise ClaudeQuotaExhausted("所有模型都打不通(額度耗盡或連續上游故障):" + " | ".join(errs[-4:]))
 
 
@@ -915,7 +942,7 @@ def cmd_run(dry=False, force=False):
     facts = build_facts(cand, tech, excerpt)
     facts_json = json.dumps(facts, ensure_ascii=False, indent=1)
 
-    draft = call_claude(DRAFT_PROMPT.replace("{FACTS}", facts_json), 300)
+    draft = call_claude(DRAFT_PROMPT.replace("{FACTS}", facts_json), 300, chain=DRAFT_MODEL_CHAIN)
     caption, headline = draft["caption_zh"], draft["card_headline"]
     threads_caption = draft.get("caption_threads_zh", "")
     print(f"\n--- caption ---\n{caption}\n--- threads({len(threads_caption)}字) ---\n{threads_caption}\n--- card: {headline} ---\n")

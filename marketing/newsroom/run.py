@@ -155,7 +155,7 @@ def cmd_scan(args):
 
 
 def cmd_draft(args):
-    from marketing.news_reactive import call_claude
+    from marketing.news_reactive import call_claude, DRAFT_MODEL_CHAIN
     items, health = sources.fetch()
     hs = sources.health_summary(health)
     print(json.dumps(hs, ensure_ascii=False))
@@ -181,7 +181,7 @@ def cmd_draft(args):
         cand = {**cand, "url": real_url}
         facts = D.build_facts(cand, excerpt)
         try:
-            d = call_claude(D.build_prompt(facts), timeout_s=240)
+            d = call_claude(D.build_prompt(facts), timeout_s=240, chain=DRAFT_MODEL_CHAIN)
         except Exception as e:
             print(f"  ✗ 產生失敗:{type(e).__name__}: {e}")
             continue
@@ -245,7 +245,7 @@ def _save(records):
 
 def cmd_roundup(args):
     """24 小時彙整輪播卡。來源層已經聚類好,所以這個版型幾乎零額外成本。"""
-    from marketing.news_reactive import call_claude
+    from marketing.news_reactive import call_claude, DRAFT_MODEL_CHAIN
     items, health = sources.fetch()
     print(json.dumps(sources.health_summary(health), ensure_ascii=False))
     ranked = rank.rank(items)[:args.n]
@@ -257,7 +257,7 @@ def cmd_roundup(args):
         print(f"   · [{r['lane']}] {r['title'][:70]}")
     facts = formats.roundup_facts(ranked)
     try:
-        d = call_claude(formats.roundup_prompt(ranked, len(ranked)), timeout_s=300)
+        d = call_claude(formats.roundup_prompt(ranked, len(ranked)), timeout_s=300, chain=DRAFT_MODEL_CHAIN)
     except Exception as e:
         print(f"  ✗ 產生失敗:{type(e).__name__}: {e}")
         return []
@@ -275,13 +275,13 @@ def cmd_roundup(args):
 
 def cmd_list(args):  # DEPRECATED 2026-09-14:世界新聞帳號不發教學型內容,入口已從 CLI 移除
     """[已退役] 存檔誘餌清單。"""
-    from marketing.news_reactive import call_claude
+    from marketing.news_reactive import call_claude, DRAFT_MODEL_CHAIN
     state = rank.load_state()
     topic = args.topic or formats.pick_topic(state)
     print(f"── 清單型:{topic}")
     facts = formats.listicle_facts(topic)
     try:
-        d = call_claude(formats.listicle_prompt(topic, args.items), timeout_s=300)
+        d = call_claude(formats.listicle_prompt(topic, args.items), timeout_s=300, chain=DRAFT_MODEL_CHAIN)
     except Exception as e:
         print(f"  ✗ 產生失敗:{type(e).__name__}: {e}")
         return []
