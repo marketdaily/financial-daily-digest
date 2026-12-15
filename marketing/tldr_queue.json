@@ -2,6 +2,138 @@
   "_comment": "日報自動裂變候選佇列(P2.5打法6資料層)——只含公版存檔結構化數字區塊萃取的短文,發文前仍須逐字核對 caption_zh(feedback_social_post_verify)。本檔不會被自動發文流程讀取。",
   "candidates": [
     {
+      "date": "2026-12-15",
+      "variant": "us",
+      "indicators": [
+        {
+          "label": "VIX 恐慌指數",
+          "value": "23.94",
+          "sub": "警戒"
+        },
+        {
+          "label": "恐貪指數",
+          "value": "45/100",
+          "sub": "Fear"
+        },
+        {
+          "label": "美國10年債",
+          "value": "4.86%",
+          "sub": "升息預期參考"
+        },
+        {
+          "label": "黃金 / 原油",
+          "value": "$3727.4 / $76.7",
+          "sub": "+1.02% / -1.06%"
+        },
+        {
+          "label": "USD/TWD 匯率",
+          "value": "33.1",
+          "sub": "台幣貶值"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "XLY 非必需消費",
+          "move": "▲ +0.14%",
+          "pct": 0.14
+        },
+        {
+          "name": "XLP 必需消費",
+          "move": "▼ -0.26%",
+          "pct": -0.26
+        },
+        {
+          "name": "XLV 醫療",
+          "move": "▼ -0.59%",
+          "pct": -0.59
+        },
+        {
+          "name": "XLI 工業",
+          "move": "▼ -0.84%",
+          "pct": -0.84
+        },
+        {
+          "name": "XLE 能源",
+          "move": "▼ -0.92%",
+          "pct": -0.92
+        },
+        {
+          "name": "XLK 科技",
+          "move": "▼ -1.85%",
+          "pct": -1.85
+        }
+      ],
+      "caption_zh": "📊 2026-12-15 美股盤後市場脈搏\nVIX 23.94(警戒) · 恐貪指數 45/100(Fear) · 美10年債 4.86% · USD/TWD 33.1\n板塊輪動:XLY 非必需消費 領漲 ▲ +0.14%、XLK 科技 重挫 ▼ -1.85%\n完整日報 → link in bio",
+      "caption_len": 149,
+      "source_archive": "docs/output/digest_2026-12-15_us.html"
+    },
+    {
+      "date": "2026-12-15",
+      "variant": "tw",
+      "indicators": [
+        {
+          "label": "VIX 恐慌指數",
+          "value": "24.61",
+          "sub": "警戒"
+        },
+        {
+          "label": "恐貪指數",
+          "value": "45/100",
+          "sub": "Neutral"
+        },
+        {
+          "label": "美國10年債",
+          "value": "4.86%",
+          "sub": "升息預期參考"
+        },
+        {
+          "label": "黃金 / 原油",
+          "value": "$3683.8 / $77.57",
+          "sub": "-1.60% / +0.48%"
+        },
+        {
+          "label": "USD/TWD 匯率",
+          "value": "33.06",
+          "sub": "台幣升貶"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "XLY 非必需消費",
+          "move": "▲ +0.14%",
+          "pct": 0.14
+        },
+        {
+          "name": "XLP 必需消費",
+          "move": "▼ -0.26%",
+          "pct": -0.26
+        },
+        {
+          "name": "XLV 醫療",
+          "move": "▼ -0.59%",
+          "pct": -0.59
+        },
+        {
+          "name": "XLI 工業",
+          "move": "▼ -0.84%",
+          "pct": -0.84
+        },
+        {
+          "name": "XLK 科技",
+          "move": "▼ -1.85%",
+          "pct": -1.85
+        },
+        {
+          "name": "XLC 通訊",
+          "move": "▼ -1.92%",
+          "pct": -1.92
+        }
+      ],
+      "caption_zh": "📊 2026-12-15 台股盤後市場脈搏\nVIX 24.61(警戒) · 恐貪指數 45/100(Neutral) · 美10年債 4.86% · USD/TWD 33.06\n板塊輪動:XLY 非必需消費 領漲 ▲ +0.14%、XLC 通訊 重挫 ▼ -1.92%\n完整日報 → link in bio",
+      "caption_len": 153,
+      "source_archive": "docs/output/digest_2026-12-15.html"
+    },
+    {
       "date": "2026-12-11",
       "variant": "us",
       "indicators": [
