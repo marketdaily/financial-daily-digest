@@ -1227,3 +1227,4 @@
 {"ts": "2026-12-15T16:06:28.087306", "post": "newsr_20261215_macro_2ba649", "results": {"threads": {"ok": true, "detail": "18014473970776909"}}}
 {"ts": "2026-12-15T17:06:37.213783", "post": "newsr_20261215_2330", "results": {"threads": {"ok": true, "detail": "17947095321096750"}}}
 {"ts": "2026-12-15T19:03:18.239840", "post": "ai_3268d59124b2", "results": {"threads": {"ok": true, "detail": {"posted": ["18003129726058217", "18075511694503552", "17989366473121329", "17942985813122960"], "root": "18003129726058217"}}}}
+{"ts": "2026-12-15T20:31:42.503454", "post": "reel_daily_2026-12-15_us", "results": {"instagram": {"ok": true, "skipped": false, "detail": "18108339803632002"}, "facebook": {"ok": true, "skipped": false, "detail": "1498532785716250"}, "youtube": {"ok": false, "skipped": true, "detail": "已暫停:Delvin拍板07-27不再用YT(帳號停權不申訴)"}, "tiktok": {"ok": false, "skipped": true, "detail": "已暫停:Delvin拍板07-29退役.勿再接勿再提setup"}}}
