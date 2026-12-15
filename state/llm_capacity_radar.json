@@ -121,8 +121,10 @@
       "nvidia/nemotron-3.5-super-vl:free",
       "recursive/flint-v1.1:free",
       "scaledown/toolcall:free",
-      "~recursive/flint-latest:free"
+      "z-ai/glm-5.3:free",
+      "~recursive/flint-latest:free",
+      "~z-ai/glm-latest:free"
     ]
   },
-  "updated": "2026-12-14 10:10"
+  "updated": "2026-12-15 10:10"
 }
