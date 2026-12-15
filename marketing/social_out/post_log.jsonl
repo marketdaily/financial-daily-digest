@@ -1210,3 +1210,6 @@
 {"ts": "2026-12-14T20:06:27.518851", "post": "newsr_20261214_aapl", "results": {"threads": {"ok": true, "detail": "17933777562181980"}}}
 {"ts": "2026-12-14T22:06:23.609346", "post": "newsr_20261214_nvda", "results": {"threads": {"ok": true, "detail": "18077913698492880"}}}
 {"ts": "2026-12-14T23:06:18.263913", "post": "newsr_20261214_world_ee9e03", "results": {"threads": {"ok": true, "detail": "18157936825529470"}}}
+{"ts": "2026-12-15T07:03:31.405937", "post": "ai_9ab6c2733dad", "results": {"threads": {"ok": true, "detail": {"posted": ["18142944859710532", "18121200764334363", "18203544829394190", "18106644497062168"], "root": "18142944859710532"}}}}
+{"ts": "2026-12-15T07:06:04.199608", "post": "ai_5b4d016e6d01", "results": {"threads": {"ok": true, "detail": {"posted": ["17970703212205521", "18116139605337515", "18093577718272422", "18135737827704309"], "root": "17970703212205521"}}}}
+{"ts": "2026-12-15T08:01:39.754320", "post": "reel_daily_2026-12-15_tw", "results": {"instagram": {"ok": true, "skipped": false, "detail": "18142553908649824"}, "facebook": {"ok": true, "skipped": false, "detail": "1993645298275004"}, "youtube": {"ok": false, "skipped": true, "detail": "已暫停:Delvin拍板07-27不再用YT(帳號停權不申訴)"}, "tiktok": {"ok": false, "skipped": true, "detail": "已暫停:Delvin拍板07-29退役.勿再接勿再提setup"}}}
