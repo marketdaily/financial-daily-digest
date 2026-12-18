@@ -2,6 +2,107 @@
   "_comment": "日報自動裂變候選佇列(P2.5打法6資料層)——只含公版存檔結構化數字區塊萃取的短文,發文前仍須逐字核對 caption_zh(feedback_social_post_verify)。本檔不會被自動發文流程讀取。",
   "candidates": [
     {
+      "date": "2026-12-18",
+      "variant": "us",
+      "indicators": [
+        {
+          "label": "VIX 恐慌指數",
+          "value": "20.88",
+          "sub": "警戒"
+        },
+        {
+          "label": "恐貪指數",
+          "value": "45/100",
+          "sub": "Neutral"
+        },
+        {
+          "label": "美國10年債",
+          "value": "4.97%",
+          "sub": "升息預期參考"
+        },
+        {
+          "label": "黃金 / 原油",
+          "value": "$3663.4 / $80.25",
+          "sub": "-1.91% / -0.82%"
+        },
+        {
+          "label": "USD/TWD 匯率",
+          "value": "33.12",
+          "sub": "台幣升貶"
+        }
+      ],
+      "sectors": [
+        {
+          "name": "XLK 科技",
+          "move": "▲ +5.71%",
+          "pct": 5.71
+        },
+        {
+          "name": "XLE 能源",
+          "move": "▲ +2.62%",
+          "pct": 2.62
+        },
+        {
+          "name": "XLI 工業",
+          "move": "▲ +2.20%",
+          "pct": 2.2
+        },
+        {
+          "name": "XLP 必需消費",
+          "move": "▼ +0.34%",
+          "pct": -0.34
+        },
+        {
+          "name": "XLP 必需消費",
+          "move": "▼ +0.34%",
+          "pct": -0.34
+        },
+        {
+          "name": "XLV 醫療",
+          "move": "▼ +0.83%",
+          "pct": -0.83
+        }
+      ],
+      "caption_zh": "📊 2026-12-18 美股盤後市場脈搏\nVIX 20.88(警戒) · 恐貪指數 45/100(Neutral) · 美10年債 4.97% · USD/TWD 33.12\n板塊輪動:XLK 科技 領漲 ▲ +5.71%、XLV 醫療 重挫 ▼ +0.83%\n完整日報 → link in bio",
+      "caption_len": 150,
+      "source_archive": "docs/output/digest_2026-12-18_us.html"
+    },
+    {
+      "date": "2026-12-18",
+      "variant": "tw",
+      "indicators": [
+        {
+          "label": "VIX 恐慌指數",
+          "value": "20.38",
+          "sub": "警戒"
+        },
+        {
+          "label": "恐貪指數",
+          "value": "45/100",
+          "sub": "Neutral"
+        },
+        {
+          "label": "美國10年債",
+          "value": "4.97%",
+          "sub": "升息預期參考"
+        },
+        {
+          "label": "黃金 / 原油",
+          "value": "$3720.2 / $80.62",
+          "sub": "漲跌%"
+        },
+        {
+          "label": "USD/TWD 匯率",
+          "value": "33.12",
+          "sub": "台幣升貶"
+        }
+      ],
+      "sectors": [],
+      "caption_zh": "📊 2026-12-18 台股盤後市場脈搏\nVIX 20.38(警戒) · 恐貪指數 45/100(Neutral) · 美10年債 4.97% · USD/TWD 33.12\n完整日報 → link in bio",
+      "caption_len": 107,
+      "source_archive": "docs/output/digest_2026-12-18.html"
+    },
+    {
       "date": "2026-12-17",
       "variant": "tw",
       "indicators": [
