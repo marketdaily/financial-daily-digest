@@ -413,3 +413,6 @@
 {"date": "2026-12-17", "market": "tw", "from": "2317", "to": "3661", "from_px": 212.0, "to_px": 4495.0}
 {"date": "2026-12-17", "market": "us", "from": "QCOM", "to": "CRWV", "from_px": 157.21, "to_px": 47.16}
 {"date": "2026-12-17", "market": "us", "from": "MRVL", "to": "CRWV", "from_px": 159.15, "to_px": 47.16}
+{"date": "2026-12-18", "market": "us", "from": "NVDA", "to": "COHR", "from_px": 137.77, "to_px": 287.37}
+{"date": "2026-12-18", "market": "us", "from": "MSFT", "to": "COHR", "from_px": 439.2, "to_px": 287.37}
+{"date": "2026-12-18", "market": "us", "from": "TSLA", "to": "COHR", "from_px": 376.03, "to_px": 287.37}
