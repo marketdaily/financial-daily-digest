@@ -4,18 +4,17 @@
   "subscribers": 54,
   "digest_clean_days_7d": "2/7",
   "fallback_7d": 0,
-  "social_posts_7d": 88
+  "social_posts_7d": 90
  },
  "digest": {
   "audit": {
    "date": "2026-12-18",
    "total_subscribers": 54,
-   "audit_failed": 4,
+   "audit_failed": 3,
    "fallback": 0,
    "personalization_failed": 0,
    "per_check": {
-    "verdict_monoculture": 3,
-    "tldr_too_short": 2
+    "tldr_too_short": 3
    }
   },
   "trend": [
@@ -57,7 +56,7 @@
    },
    {
     "date": "2026-12-18",
-    "audit_failed": 4,
+    "audit_failed": 3,
     "fallback": 0,
     "total": 54
    }
@@ -130,11 +129,13 @@
     "date": "2026-12-18",
     "market": "us",
     "start": "18:20:01",
-    "done": null,
-    "lateness_min": null,
-    "verdict": "incomplete",
+    "done": "20:01:26",
+    "lateness_min": 1.4,
+    "verdict": "on_time",
     "llm_tiers": {
-     "gemini": 6
+     "gemini": 111,
+     "groq_free": 10,
+     "cf_free": 6
     }
    }
   ]
@@ -160,5 +161,5 @@
   "guard_alert_tw": true,
   "guard_alert_us": false
  },
- "generated_utc": "2026-12-18T10:38:01Z"
+ "generated_utc": "2026-12-18T12:08:00Z"
 }
